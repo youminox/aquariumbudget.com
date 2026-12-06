@@ -1,0 +1,107 @@
+{
+  "id": 272,
+  "type": "informational",
+  "cluster": "fish-invertebrate-stocking",
+  "slug": "avoiding-aggressive-fish-returns-and-losses",
+  "title": "Checking Temperament Before Buying to Avoid Rehoming Costs",
+  "metaTitle": "Understanding Compatible Community Fish Lists",
+  "metaDescription": "Learn how to create a compatible community fish list for your aquarium, ensuring a peaceful environment and avoiding costly rehoming.",
+  "primaryKeyword": "compatible community fish list",
+  "searchIntentSummary": "Educational cost and care guide answering compatible community fish list for US freshwater hobbyists",
+  "excerpt": "Creating a compatible community fish list is essential for a thriving aquarium. Discover how to select fish that coexist harmoniously and save on rehoming costs.",
+  "readTime": "7 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/avoiding-aggressive-fish-returns-and-losses.webp",
+  "imageAlt": "A diverse freshwater aquarium with compatible community fish.",
+  "amazonProductFocus": "cherry shrimp tank sponge filter",
+  "targetTransactionalSlug": "best-equipment-for-neocaridina-shrimp-tanks",
+  "relatedSlugs": [
+    "best-equipment-for-neocaridina-shrimp-tanks",
+    "best-starter-kit-gear-for-betta-fish",
+    "best-filtration-and-food-for-fancy-goldfish",
+    "best-gear-for-african-cichlid-rock-tanks"
+  ],
+  "keyTakeaways": [
+    "Selecting compatible fish can save you up to $100 in rehoming costs.",
+    "A well-planned community tank can hold 10-12 small fish per 10 gallons.",
+    "Utilizing a sponge filter can cost approximately $10-$15 and improve water quality."
+  ],
+  "sections": [
+    {
+      "heading": "The Importance of a Compatible Community Fish List",
+      "paragraphs": [
+        "When setting up a freshwater aquarium, one of the most critical steps is creating a compatible community fish list. This list ensures that the species you choose can live together peacefully, reducing stress and aggression. A well-thought-out list can prevent costly rehoming scenarios, which can average around $50 to $100 per fish depending on the species and local market.",
+        "Understanding the temperament of each fish species is vital. Some fish are territorial, while others are more docile. For instance, tetras and guppies are generally peaceful and can coexist, while cichlids may require more space and specific tank conditions to thrive. By doing your research and compiling a compatible community fish list, you can create a harmonious environment that benefits both the fish and the hobbyist."
+      ]
+    },
+    {
+      "heading": "Factors to Consider When Building Your List",
+      "paragraphs": [
+        "When creating your compatible community fish list, consider factors such as size, temperament, and water parameters. For example, a 20-gallon tank can comfortably house up to 20 small fish, provided they are compatible. It's essential to account for the adult size of each species to avoid overcrowding, which can lead to stress and health issues.",
+        "Additionally, pay attention to the water temperature and pH levels preferred by each species. Most community fish thrive in temperatures between 72°F and 78°F, but some may require specific conditions. A good practice is to keep a thermometer and water testing kit handy to ensure your tank's environment remains stable."
+      ],
+      "bullets": [
+        "Research fish sizes and adult growth.",
+        "Monitor water parameters regularly.",
+        "Consider behavioral traits and tank hierarchy."
+      ]
+    },
+    {
+      "heading": "Cost-Effective Equipment for Community Tanks",
+      "paragraphs": [
+        "Investing in the right equipment is crucial for maintaining a healthy community tank. A cherry shrimp tank sponge filter, for instance, is an excellent choice for providing biological filtration without disturbing delicate shrimp. These filters typically range from $10 to $15 and are energy-efficient, consuming about 2-5 watts of power, which translates to roughly $0.03 to $0.08 per month in electricity costs.",
+        "In addition to filtration, consider other essential equipment such as heaters, lighting, and substrate. A reliable heater for a 20-gallon tank may cost around $30, while LED lighting can range from $20 to $50. Budgeting for these items will help ensure that your aquarium remains a safe and inviting environment for your fish."
+      ],
+      "table": {
+        "headers": [
+          "Equipment",
+          "Cost (USD)",
+          "Power Consumption (W)",
+          "Monthly Cost (USD)"
+        ],
+        "rows": [
+          [
+            "Sponge Filter",
+            "10-15",
+            "2-5",
+            "0.03-0.08"
+          ],
+          [
+            "Heater",
+            "30",
+            "100",
+            "0.48"
+          ],
+          [
+            "LED Lighting",
+            "20-50",
+            "20",
+            "0.32-0.80"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Final Thoughts on Community Fish Compatibility",
+      "paragraphs": [
+        "Creating a compatible community fish list is not just about choosing fish that look good together; it’s about understanding their needs and behaviors. By carefully selecting species that can coexist peacefully, you can minimize stress and enhance the overall health of your aquarium. This proactive approach can save you from the financial burden of rehoming fish that do not get along, which can be costly and time-consuming.",
+        "Ultimately, the goal is to enjoy your aquarium and the beauty of your fish. By investing time in research and planning, you can create a thriving community tank that brings joy for years to come."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a compatible community fish list?",
+      "a": "A compatible community fish list is a selection of fish species that can coexist peacefully in the same aquarium, taking into account their size, temperament, and environmental needs."
+    },
+    {
+      "q": "How many fish can I keep in a 10-gallon tank?",
+      "a": "You can typically keep about 10-12 small fish in a 10-gallon tank, but it's essential to consider the adult size and compatibility of each species."
+    },
+    {
+      "q": "What equipment do I need for a community tank?",
+      "a": "Essential equipment includes a reliable filtration system, heater, lighting, and substrate. A sponge filter is a great option for maintaining water quality without disturbing sensitive species."
+    }
+  ]
+}

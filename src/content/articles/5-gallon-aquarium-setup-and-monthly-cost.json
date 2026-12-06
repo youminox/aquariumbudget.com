@@ -1,0 +1,131 @@
+{
+  "id": 11,
+  "type": "informational",
+  "cluster": "tank-sizes-setup-budgets",
+  "slug": "5-gallon-aquarium-setup-and-monthly-cost",
+  "title": "How Much Does a 5-Gallon Freshwater Aquarium Cost in Year 1?",
+  "metaTitle": "5 Gallon Aquarium Cost: Year 1 Breakdown",
+  "metaDescription": "Explore the total costs of setting up a 5-gallon freshwater aquarium in the first year, including equipment, maintenance, and more.",
+  "primaryKeyword": "5 gallon aquarium cost",
+  "searchIntentSummary": "Educational cost and care guide answering 5 gallon aquarium cost for US freshwater hobbyists",
+  "excerpt": "Thinking about starting a 5-gallon freshwater aquarium? Discover the full cost breakdown for year one to help you budget effectively.",
+  "readTime": "6 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/5-gallon-aquarium-setup-and-monthly-cost.webp",
+  "imageAlt": "5-gallon freshwater aquarium setup with plants and fish",
+  "amazonProductFocus": "5 gallon glass aquarium kit",
+  "targetTransactionalSlug": "best-5-gallon-freshwater-aquarium-kits",
+  "relatedSlugs": [
+    "best-5-gallon-freshwater-aquarium-kits",
+    "best-10-gallon-freshwater-starter-kits",
+    "best-20-gallon-long-aquarium-kits",
+    "best-29-gallon-freshwater-aquarium-kits"
+  ],
+  "keyTakeaways": [
+    "Initial setup costs average around $100-$150.",
+    "Monthly maintenance expenses can be as low as $5.",
+    "Total first-year cost can reach approximately $200-$250."
+  ],
+  "sections": [
+    {
+      "heading": "Initial Setup Costs",
+      "paragraphs": [
+        "The initial setup cost for a 5-gallon aquarium can vary significantly based on the type of equipment you choose. A basic glass aquarium kit typically costs between $50 to $100. This kit usually includes the tank, a filter, and a light. However, additional items such as a heater, substrate, plants, and decorations will add to your overall expenses.",
+        "For a complete setup, you can expect to spend around $100 to $150. This includes purchasing essential equipment such as a heater (approximately $20), substrate (around $15), and decorations (about $10). If you opt for live plants, budget an additional $20. These costs can fluctuate based on brand and quality."
+      ],
+      "bullets": [
+        "Glass aquarium kit: $50 - $100",
+        "Heater: $20",
+        "Substrate: $15",
+        "Plants and decorations: $30"
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Estimated Cost (USD)"
+        ],
+        "rows": [
+          [
+            "Glass Aquarium Kit",
+            "$50 - $100"
+          ],
+          [
+            "Heater",
+            "$20"
+          ],
+          [
+            "Substrate",
+            "$15"
+          ],
+          [
+            "Plants & Decorations",
+            "$30"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Monthly Maintenance Expenses",
+      "paragraphs": [
+        "Once your 5-gallon aquarium is set up, you'll need to consider ongoing maintenance costs. This includes electricity for the filter and heater, water conditioner, food for your fish, and any replacement supplies like filter cartridges. On average, you can expect to spend around $5 per month on these items.",
+        "Electricity costs for running a 5-gallon aquarium are generally low. Assuming your filter uses about 5 watts and your heater uses about 25 watts, your total monthly electricity usage would be around 22 kWh. At an average US electricity rate of $0.16 per kWh, this translates to roughly $3.52 per month for electricity alone."
+      ],
+      "bullets": [
+        "Estimated monthly maintenance: $5",
+        "Electricity for filter and heater: ~$3.52",
+        "Food and water conditioner: ~$1.50"
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Monthly Cost (USD)"
+        ],
+        "rows": [
+          [
+            "Electricity",
+            "$3.52"
+          ],
+          [
+            "Food",
+            "$1.00"
+          ],
+          [
+            "Water Conditioner",
+            "$0.50"
+          ],
+          [
+            "Miscellaneous Supplies",
+            "$0.98"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Total Yearly Cost Breakdown",
+      "paragraphs": [
+        "When you add up the initial setup costs and the monthly maintenance expenses, the total first-year cost for a 5-gallon aquarium typically ranges from $200 to $250. This includes the initial setup of approximately $100 to $150 and ongoing monthly costs of about $5, which totals around $60 for the year.",
+        "It's important to note that these figures can vary based on your specific choices and the types of fish or plants you decide to maintain. For example, if you choose more expensive fish or additional equipment, your costs may increase."
+      ],
+      "bullets": [
+        "Initial setup: $100 - $150",
+        "Annual maintenance: ~$60",
+        "Total first-year cost: $200 - $250"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best way to budget for a 5-gallon aquarium?",
+      "a": "Start by calculating your initial setup costs, then estimate monthly maintenance expenses. It's wise to set aside a little extra for unexpected expenses."
+    },
+    {
+      "q": "How often should I change the water in my 5-gallon aquarium?",
+      "a": "It's recommended to change about 10-20% of the water weekly to maintain water quality and fish health."
+    },
+    {
+      "q": "Can I keep different types of fish in a 5-gallon tank?",
+      "a": "Yes, but ensure you choose small, compatible species and avoid overcrowding to maintain a healthy environment."
+    }
+  ]
+}

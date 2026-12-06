@@ -1,0 +1,114 @@
+{
+  "id": 31,
+  "type": "transactional",
+  "cluster": "filters-filtration-media",
+  "slug": "best-hob-filters-for-20-gallon-tanks",
+  "title": "Best Hang-on-Back Filters for 20-Gallon Freshwater Tanks",
+  "metaTitle": "Best Hang-on-Back Filters for 20-Gallon Freshwater Tanks",
+  "metaDescription": "Compare the best HOB filters for 20-gallon aquariums on Amazon: AquaClear 30/50, Seachem Tidal 35, and Marineland Penguin—wattage, media cost, and pros/cons.",
+  "primaryKeyword": "best hob filter 20 gallon",
+  "searchIntentSummary": "Commercial buyer's guide and Amazon comparison for best hob filter 20 gallon",
+  "excerpt": "Stop overpaying for disposable filter cartridges. We compare the quietest, lowest-running-cost hang-on-back filters for 20-gallon US freshwater setups.",
+  "readTime": "7 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/best-hob-filters-for-20-gallon-tanks.webp",
+  "imageAlt": "Hang-on-back aquarium filter running quietly on a 20-gallon planted freshwater tank",
+  "amazonProductFocus": "AquaClear 30 50 HOB filter",
+  "targetTransactionalSlug": "best-hob-filters-for-20-gallon-tanks",
+  "relatedSlugs": [
+    "aquaclear-vs-seachem-tidal-hob-review",
+    "how-to-ditch-disposable-filter-cartridges",
+    "20-gallon-long-vs-high-aquarium-cost"
+  ],
+  "keyTakeaways": [
+    "A media-basket HOB like the AquaClear 50 or Seachem Tidal 35 eliminates $50+/year in disposable cartridges.",
+    "Aim for 100 to 200 GPH (5x–10x turnover per hour) on a 20-gallon community tank.",
+    "Every model below draws just 5W to 7W—less than $0.85/month in US electricity."
+  ],
+  "commercialPicks": [
+    {
+      "rank": 1,
+      "badge": "Best Overall Value",
+      "name": "AquaClear 50 Power Filter",
+      "bestFor": "20-Gallon Long & Heavily Stocked Community Tanks",
+      "priceRange": "$38 – $46",
+      "wattageOrSpec": "200 GPH · 6W Motor",
+      "pros": [
+        "Huge open media basket holds reusable sponge, floss & ceramic rings",
+        "Adjustable flow slider slows current for bettas or feeding time",
+        "Under $0.70/month in electricity at US average rates"
+      ],
+      "cons": [
+        "Not self-priming after a power outage if water level drops low",
+        "Intake tube benefits from a $4 pre-filter sponge for shrimp safety"
+      ],
+      "amazonQuery": "AquaClear 50 Power Filter"
+    },
+    {
+      "rank": 2,
+      "badge": "Best Self-Priming HOB",
+      "name": "Seachem Tidal 35 Power Filter",
+      "bestFor": "Beginners & Apartment Tanks With Frequent Outages",
+      "priceRange": "$39 – $48",
+      "wattageOrSpec": "130 GPH · 5W Pump-in-Tank",
+      "pros": [
+        "Submerged pump auto-primes immediately after power interruptions",
+        "Built-in surface skimmer removes oily protein biofilm",
+        "Includes Seachem Matrix bio-media out of the box"
+      ],
+      "cons": [
+        "Slightly smaller media basket than AquaClear 50",
+        "Surface skimmer slots should be baffled for tiny fry"
+      ],
+      "amazonQuery": "Seachem Tidal 35 Power Filter"
+    },
+    {
+      "rank": 3,
+      "badge": "Best Budget Starter",
+      "name": "AquaClear 30 Power Filter",
+      "bestFor": "Lightly Stocked 15–20 Gallon Planted Tanks",
+      "priceRange": "$32 – $38",
+      "wattageOrSpec": "150 GPH · 6W Motor",
+      "pros": [
+        "Lower upfront cost while keeping the same reusable 3-stage design",
+        "Compact footprint fits tight tank-to-wall clearances",
+        "Replacement impellers are inexpensive and widely available"
+      ],
+      "cons": [
+        "Less headroom if you overstock goldfish or messy livebearers"
+      ],
+      "amazonQuery": "AquaClear 30 Power Filter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Why Media-Basket HOBs Beat Cartridge Filters on Budget",
+      "paragraphs": [
+        "Many starter aquarium kits ship with cartridge-based hang-on-back filters that tell you to throw away the floss-and-carbon cartridge every 3 to 4 weeks. Not only does replacing proprietary cartridges cost $50 to $75 per year, it also discards beneficial nitrifying bacteria.",
+        "Switching to an open-basket HOB like the AquaClear 50 or Seachem Tidal 35 lets you rinse a coarse sponge in old tank water for years while keeping ceramic rings permanently colonized."
+      ]
+    },
+    {
+      "heading": "Sizing 20-Gallon Turnover Without Blowing Fish Around",
+      "paragraphs": [
+        "For a standard 20-gallon community tank with tetras, rasboras, and corydoras, 130 to 200 GPH (gallons per hour) delivers crystal-clear water without creating a whirlpool. If you keep a betta or long-finned guppies, pair an adjustable HOB with an intake pre-filter sponge to soften outflow."
+      ]
+    }
+  ],
+  "buyersGuideChecklist": [
+    "Verify your tank rim thickness—rimmed 20-gallon tanks fit all standard HOB hangers.",
+    "Add a $4–$6 coarse intake pre-filter sponge if keeping cherry shrimp or small rasboras.",
+    "Skip replacement carbon cartridges unless removing medications; invest in ceramic bio-rings once."
+  ],
+  "faqs": [
+    {
+      "q": "Is the AquaClear 50 too strong for a 20-gallon tank?",
+      "a": "No. Its flow control lever reduces output down to roughly 66 GPH, making it versatile for both gentle planted setups and heavily stocked community tanks."
+    },
+    {
+      "q": "How much electricity does a 20-gallon HOB filter use per year?",
+      "a": "A 5W to 6W HOB filter running 24/7 consumes about 44 to 53 kWh per year—roughly $7 to $8.50 annually at $0.16/kWh."
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": 80,
+  "type": "informational",
+  "cluster": "filters-filtration-media",
+  "slug": "yearly-filter-maintenance-budget-by-tank-size",
+  "title": "Annual Filter Media & Electricity Cost From 5 to 125 Gallons",
+  "metaTitle": "Annual Filter Cost by Gallon: 5 to 125 Gallons",
+  "metaDescription": "Discover the annual filter cost by gallon for freshwater aquariums from 5 to 125 gallons, including media and electricity expenses.",
+  "primaryKeyword": "annual filter cost by gallon",
+  "searchIntentSummary": "Educational cost and care guide answering annual filter cost by gallon for US freshwater hobbyists",
+  "excerpt": "Understanding the annual filter cost by gallon is essential for every freshwater hobbyist. This guide breaks down the costs associated with filter media and electricity for tanks of various sizes.",
+  "readTime": "7 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/yearly-filter-maintenance-budget-by-tank-size.webp",
+  "imageAlt": "Aquarium filter media and electricity cost breakdown",
+  "amazonProductFocus": "aquarium intake pre filter sponge",
+  "targetTransactionalSlug": "best-intake-pre-filter-sponges-for-hob",
+  "relatedSlugs": [
+    "best-intake-pre-filter-sponges-for-hob",
+    "best-hob-filters-for-20-gallon-tanks",
+    "best-hob-filters-for-55-gallon-aquariums",
+    "best-canister-filters-for-40-to-75-gallons"
+  ],
+  "keyTakeaways": [
+    "Annual filter media costs range from $10 to $50 depending on tank size.",
+    "Electricity costs for filters average $5 to $30 annually based on wattage.",
+    "Total annual filter costs can vary from $15 to $80 per year per tank."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding Filter Costs",
+      "paragraphs": [
+        "When maintaining a freshwater aquarium, understanding the annual filter cost by gallon is crucial for budgeting. This cost comprises two main components: filter media and electricity. Filter media includes sponges, cartridges, and other materials that need to be replaced periodically, while electricity costs depend on the wattage of the filter and how long it operates each day.",
+        "For example, a typical filter for a 20-gallon aquarium may use a 15-watt pump running 24 hours a day. By calculating the electricity cost and adding the filter media expenses, hobbyists can get a clearer picture of their annual filter costs."
+      ]
+    },
+    {
+      "heading": "Calculating Annual Filter Media Costs",
+      "paragraphs": [
+        "Filter media costs can vary significantly based on the size and type of aquarium. For smaller tanks (5-20 gallons), you can expect to spend about $10 to $20 annually on filter media. As the tank size increases, so does the cost, with larger tanks (75-125 gallons) potentially requiring $30 to $50 per year for media replacements.",
+        "Here’s a quick breakdown of estimated annual filter media costs by tank size:"
+      ],
+      "table": {
+        "headers": [
+          "Tank Size (Gallons)",
+          "Annual Media Cost (USD)"
+        ],
+        "rows": [
+          [
+            "5-10",
+            "$10"
+          ],
+          [
+            "20",
+            "$15"
+          ],
+          [
+            "40",
+            "$25"
+          ],
+          [
+            "75",
+            "$40"
+          ],
+          [
+            "125",
+            "$50"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Estimating Electricity Costs",
+      "paragraphs": [
+        "Electricity costs for aquarium filters are calculated based on the filter's wattage and the average electricity rate in the U.S., which is approximately $0.16 per kWh. To find the annual electricity cost, you can use the formula: (Wattage × Hours per Day × Days per Year) / 1000 × Cost per kWh.",
+        "For instance, if you have a 15-watt filter running 24 hours a day, the annual electricity cost would be: (15 × 24 × 365) / 1000 × 0.16 = $21.06. This calculation helps hobbyists understand how much they will spend on electricity for their aquarium filters."
+      ],
+      "table": {
+        "headers": [
+          "Tank Size (Gallons)",
+          "Wattage",
+          "Annual Electricity Cost (USD)"
+        ],
+        "rows": [
+          [
+            "5-10",
+            "10",
+            "$13.15"
+          ],
+          [
+            "20",
+            "15",
+            "$21.06"
+          ],
+          [
+            "40",
+            "20",
+            "$28.97"
+          ],
+          [
+            "75",
+            "30",
+            "$43.45"
+          ],
+          [
+            "125",
+            "40",
+            "$58.93"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Total Annual Filter Costs by Gallon",
+      "paragraphs": [
+        "Combining the costs of filter media and electricity gives a comprehensive view of the total annual filter cost by gallon. For example, a 20-gallon tank might incur $15 for media and $21 for electricity, totaling $36 annually. Understanding these costs helps hobbyists plan their budgets effectively and ensures they can maintain their tanks without unexpected expenses.",
+        "Here’s a summary of the total annual filter costs by tank size:"
+      ],
+      "table": {
+        "headers": [
+          "Tank Size (Gallons)",
+          "Total Annual Cost (USD)"
+        ],
+        "rows": [
+          [
+            "5-10",
+            "$23.15"
+          ],
+          [
+            "20",
+            "$36.06"
+          ],
+          [
+            "40",
+            "$53.97"
+          ],
+          [
+            "75",
+            "$83.45"
+          ],
+          [
+            "125",
+            "$108.93"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How often should I replace filter media?",
+      "a": "Filter media should typically be replaced every 1-3 months, depending on the type and the tank's bioload."
+    },
+    {
+      "q": "What factors affect my filter's electricity cost?",
+      "a": "The wattage of your filter, how long it runs each day, and your local electricity rates will all affect your filter's electricity cost."
+    },
+    {
+      "q": "Are there ways to reduce filter costs?",
+      "a": "Yes, using energy-efficient filters, maintaining your equipment well, and optimizing your tank's bioload can help reduce overall filter costs."
+    }
+  ]
+}

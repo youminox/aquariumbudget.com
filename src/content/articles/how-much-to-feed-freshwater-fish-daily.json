@@ -1,0 +1,90 @@
+{
+  "id": 303,
+  "type": "informational",
+  "cluster": "fish-food-medications-care",
+  "slug": "how-much-to-feed-freshwater-fish-daily",
+  "title": "The 90-Second Feeding Rule to Stretch Every Jar of Fish Food",
+  "metaTitle": "How Much Feed Aquarium Fish: A Cost Guide",
+  "metaDescription": "Learn how much feed aquarium fish with our detailed guide. Understand feeding amounts, costs, and tips for US freshwater hobbyists.",
+  "primaryKeyword": "how much feed aquarium fish",
+  "searchIntentSummary": "Educational cost and care guide answering how much feed aquarium fish for US freshwater hobbyists",
+  "excerpt": "Feeding your aquarium fish properly is crucial for their health and your budget. Discover how much feed aquarium fish to optimize your feeding routine.",
+  "readTime": "6 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/how-much-to-feed-freshwater-fish-daily.webp",
+  "imageAlt": "Aquarium fish being fed with pellets",
+  "amazonProductFocus": "New Life Spectrum Betta Hikari Bio-Gold",
+  "targetTransactionalSlug": "best-betta-fish-pellets-high-protein",
+  "relatedSlugs": [
+    "best-betta-fish-pellets-high-protein",
+    "best-tropical-fish-pellets-and-flakes",
+    "best-sinking-wafers-for-bottom-dwellers",
+    "best-automatic-fish-feeders-for-vacations"
+  ],
+  "keyTakeaways": [
+    "Feed your fish 2-3% of their body weight daily for optimal health.",
+    "A 100g jar of New Life Spectrum Betta food costs around $15 and lasts about 2 months.",
+    "Using the 90-second feeding rule can help prevent overfeeding and waste."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding Fish Feeding Needs",
+      "paragraphs": [
+        "In the aquarium hobby, understanding how much feed aquarium fish is essential for maintaining a healthy environment. Generally, fish should be fed 2-3% of their body weight daily. This percentage can vary based on the species, age, and activity level of the fish. For example, a 1-inch Betta fish weighing approximately 0.5 grams would require about 0.01 to 0.015 grams of food each day.",
+        "To simplify feeding, many aquarists use the 90-second feeding rule: feed your fish for 90 seconds and observe their behavior. If they consume all the food within this time, you can adjust the amount slightly in the next feeding. This method helps prevent overfeeding, which can lead to water quality issues and health problems."
+      ]
+    },
+    {
+      "heading": "Calculating Daily Feeding Costs",
+      "paragraphs": [
+        "To calculate how much feed aquarium fish will cost you, first determine the amount of food needed for your specific fish. For instance, a 100g jar of New Life Spectrum Betta food costs around $15. If you feed your Betta 0.01 grams of food daily, that jar will last approximately 10,000 days, or about 27 years. However, this is theoretical; realistically, fish food will expire before that.",
+        "Assuming you feed your Betta 0.015 grams daily, the jar would last about 6,667 days, or roughly 18 months. This means your monthly cost for this food would be about $0.83. To maintain a healthy feeding routine, it's essential to monitor your fish's health and adjust feeding amounts based on their needs."
+      ],
+      "table": {
+        "headers": [
+          "Food Type",
+          "Cost (USD)",
+          "Daily Feeding Amount (grams)",
+          "Days Supply"
+        ],
+        "rows": [
+          [
+            "New Life Spectrum Betta",
+            "$15",
+            "0.015",
+            "6,667"
+          ],
+          [
+            "Hikari Bio-Gold",
+            "$12",
+            "0.015",
+            "5,000"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Tips for Efficient Feeding",
+      "paragraphs": [
+        "To optimize your feeding routine and ensure your fish thrive, consider these tips. First, always choose high-quality fish food like New Life Spectrum or Hikari Bio-Gold, which provide essential nutrients and minimize waste. Second, feed your fish at the same time each day to establish a routine, which can help reduce stress in your aquatic pets.",
+        "Lastly, be mindful of the water quality in your aquarium. Uneaten food can lead to ammonia spikes and other water quality issues. Regularly test your water parameters and perform water changes as needed to maintain a healthy environment for your fish."
+      ],
+      "bullets": [
+        "Choose high-quality pellets or flakes.",
+        "Feed at the same time daily for routine.",
+        "Monitor water quality regularly."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How often should I feed my aquarium fish?",
+      "a": "Generally, feed your fish 1-2 times a day, providing only as much food as they can consume in about 90 seconds."
+    },
+    {
+      "q": "What happens if I overfeed my fish?",
+      "a": "Overfeeding can lead to poor water quality, increased ammonia levels, and health issues for your fish. Always start with smaller amounts and adjust as needed."
+    }
+  ]
+}

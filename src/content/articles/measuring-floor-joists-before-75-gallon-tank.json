@@ -1,0 +1,102 @@
+{
+  "id": 343,
+  "type": "informational",
+  "cluster": "stands-siphons-maintenance-gear",
+  "slug": "measuring-floor-joists-before-75-gallon-tank",
+  "title": "Checking Floor Joist Direction Before Placing a 75–125 Gal Tank",
+  "metaTitle": "Floor Joists for 75 Gallon Aquarium: Essential Guide",
+  "metaDescription": "Learn how to check floor joists for a 75 gallon aquarium. Understand costs, care, and maintenance for safe aquarium placement.",
+  "primaryKeyword": "floor joists 75 gallon aquarium",
+  "searchIntentSummary": "Educational cost and care guide answering floor joists 75 gallon aquarium for US freshwater hobbyists",
+  "excerpt": "Understanding floor joists is crucial for safely placing a 75 gallon aquarium. This guide covers costs and care tips for US freshwater hobbyists.",
+  "readTime": "7 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/measuring-floor-joists-before-75-gallon-tank.webp",
+  "imageAlt": "Diagram showing floor joists and aquarium placement",
+  "amazonProductFocus": "Python No Spill Clean and Fill",
+  "targetTransactionalSlug": "best-python-and-sink-water-changers",
+  "relatedSlugs": [
+    "best-python-and-sink-water-changers",
+    "best-aquarium-stands-for-20-and-40-gallons",
+    "best-aquarium-stands-for-55-and-75-gallons",
+    "best-gravel-vacuums-and-manual-siphons"
+  ],
+  "keyTakeaways": [
+    "A 75 gallon aquarium weighs approximately 800 lbs when full.",
+    "Floor joist direction can impact structural integrity; check before setup.",
+    "Using a Python No Spill Clean and Fill can save time and reduce water spillage."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding Floor Joists",
+      "paragraphs": [
+        "Floor joists are critical structural elements that support the weight of your aquarium. For a 75 gallon aquarium, the total weight can reach around 800 lbs when filled with water, substrate, and decorations. It's essential to ensure that your floor can handle this weight, especially if the aquarium is placed on a second floor or above.",
+        "To determine the direction of your floor joists, you can tap on the floor; a hollow sound usually indicates a space between joists, while a solid sound indicates you are over one. Typically, joists run perpendicular to the direction of the floor beams, which is important for evenly distributing the weight of your aquarium."
+      ],
+      "bullets": [
+        "Check local building codes for weight limits.",
+        "Use a stud finder to locate joists easily.",
+        "Consider reinforcing the floor if necessary."
+      ]
+    },
+    {
+      "heading": "Calculating Weight and Load Distribution",
+      "paragraphs": [
+        "When planning to set up a 75 gallon aquarium, you must consider both the weight of the tank and how it will be distributed across the floor joists. The weight of the aquarium, when filled, can be calculated using the formula: Weight (lbs) = Volume (gallons) × 8.34 (weight of 1 gallon of water). For a 75 gallon tank, this equals approximately 625 lbs of water alone, plus the weight of the tank itself, substrate, and decorations.",
+        "To ensure that the load is distributed evenly, it is advisable to place the aquarium parallel to the floor joists. This will help minimize stress on any single joist and reduce the risk of structural failure."
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Weight (lbs)",
+          "Total Weight (lbs)"
+        ],
+        "rows": [
+          [
+            "75 Gallon Water",
+            "625",
+            "625"
+          ],
+          [
+            "75 Gallon Tank",
+            "150",
+            "150"
+          ],
+          [
+            "Substrate and Decorations",
+            "25",
+            "25"
+          ],
+          [
+            "Total",
+            "",
+            "800"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Maintenance and Care Considerations",
+      "paragraphs": [
+        "Once your aquarium is securely placed, regular maintenance is essential for the health of your aquatic life and the longevity of your equipment. Using tools like the Python No Spill Clean and Fill can make water changes and maintenance much easier. This device allows you to siphon water out of the tank and refill it from a sink, minimizing the risk of spills and making the process more efficient.",
+        "Additionally, ensure that the area around your aquarium is free from moisture and that any spills are cleaned up immediately. This will help protect your flooring and the structural integrity of your home."
+      ],
+      "bullets": [
+        "Perform regular water changes to maintain water quality.",
+        "Use a Python No Spill Clean and Fill for efficiency.",
+        "Check for leaks and seal any gaps promptly."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I know if my floor can support a 75 gallon aquarium?",
+      "a": "Check the direction of your floor joists and consult local building codes for weight limits. You may also want to reinforce the area if necessary."
+    },
+    {
+      "q": "What is the best way to maintain a 75 gallon aquarium?",
+      "a": "Regular water changes, using quality equipment like the Python No Spill Clean and Fill, and monitoring water parameters are key to maintaining a healthy aquarium."
+    }
+  ]
+}

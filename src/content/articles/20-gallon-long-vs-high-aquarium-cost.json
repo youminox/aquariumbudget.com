@@ -1,0 +1,78 @@
+{
+  "id": 14,
+  "type": "informational",
+  "cluster": "tank-sizes-setup-budgets",
+  "slug": "20-gallon-long-vs-high-aquarium-cost",
+  "title": "20-Gallon Long vs High Aquarium Cost & Equipment Guide",
+  "metaTitle": "20-Gallon Long vs High Aquarium Cost & Equipment Guide",
+  "metaDescription": "Compare 20-gallon long vs 20-gallon high freshwater aquarium setup costs, LED lighting wattage, monthly US electricity bills, and Year-1 budgets.",
+  "primaryKeyword": "20 gallon aquarium cost",
+  "searchIntentSummary": "Educational cost and care guide answering 20 gallon aquarium cost for US freshwater hobbyists",
+  "excerpt": "Both hold 20 gallons of water, yet a 20-gallon long and a 20-gallon high have very different lighting, substrate, and stand budgets. Here is the exact Year-1 US cost comparison.",
+  "readTime": "6 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/20-gallon-long-vs-high-aquarium-cost.webp",
+  "imageAlt": "20-gallon long planted freshwater aquarium in a sunlit US living room",
+  "amazonProductFocus": "20 gallon long glass aquarium",
+  "targetTransactionalSlug": "best-20-gallon-long-aquarium-kits",
+  "relatedSlugs": [
+    "10-gallon-aquarium-setup-and-monthly-cost",
+    "29-gallon-aquarium-first-year-budget",
+    "best-hob-filters-for-20-gallon-tanks"
+  ],
+  "keyTakeaways": [
+    "A 20-gallon long (30\" × 12\" × 12\") typically costs $335 to set up and ~$15/month to run in the US ($515 Year-1 total).",
+    "A 20-gallon high (24\" × 12\" × 16\") saves $15–$25 on a shorter LED light and stand, but requires stronger PAR if growing rooted plants.",
+    "Choosing a media-basket HOB filter instead of disposable cartridges saves $45–$65 per year in replacement costs."
+  ],
+  "sections": [
+    {
+      "heading": "Upfront Setup Cost: 20-Gallon Long vs 20-Gallon High",
+      "paragraphs": [
+        "In the United States, bare glass 20-gallon tanks sell for $28 to $55 depending on seasonal half-off sales at major pet retailers. While the glass box price is nearly identical, the footprint difference—30 inches wide on a 20-gallon long versus 24 inches on a 20-gallon high—changes your stand, glass lid, LED bar, and substrate budget.",
+        "Because a 20-gallon long has 25% more floor area (360 square inches vs. 288 square inches), you need roughly 5 extra pounds of sand or aquasoil and a 30-inch LED fixture instead of a 24-inch bar. However, that shallower 12-inch water depth lets a budget $35 LED grow lush plants without upgrading to an expensive high-PAR fixture."
+      ],
+      "table": {
+        "headers": ["Expense Category", "20-Gal Long (30\"×12\"×12\")", "20-Gal High (24\"×12\"×16\")"],
+        "rows": [
+          ["Glass Tank & Hinged Lid", "$65", "$58"],
+          ["Stand (Steel or Solid Wood)", "$85", "$75"],
+          ["HOB Filter + Bio Media", "$42", "$42"],
+          ["100W Submersible Heater", "$32", "$32"],
+          ["Full-Spectrum LED Light", "$42", "$36"],
+          ["Substrate, Decor & Test Kit", "$69", "$62"],
+          ["Total Initial Setup", "$335", "$305"]
+        ]
+      }
+    },
+    {
+      "heading": "Monthly Running Cost & US Electricity Math",
+      "paragraphs": [
+        "At the US national average electricity rate of $0.16 per kWh, a 20-gallon tank draws roughly 24 to 30 kWh per month. A 6-watt HOB filter running 24/7 uses just $0.69/month, an 18-watt LED running 8 hours a day costs $0.69/month, and a 100-watt heater cycling 30% of the day adds about $3.46/month.",
+        "Adding $5.00/month for quality micro pellets, $3.00/month for concentrated dechlorinator and water tests, and $2.50/month amortized for filter floss brings total monthly operating expenses to $15.34/month."
+      ],
+      "bullets": [
+        "Annual electricity cost at $0.16/kWh: ~$58/year",
+        "Annual food, conditioner & media cost: ~$126/year",
+        "Combined Year-1 ownership total (setup + 12 months): $489 to $519"
+      ]
+    },
+    {
+      "heading": "Which Footprint Delivers Better Value for Fish & Plants?",
+      "paragraphs": [
+        "For active schooling fish like neon tetras, harlequin rasboras, and corydoras catfish, the 20-gallon long provides 25% more horizontal swimming room and gas exchange surface area. If you plan to upgrade your filtration early, pairing either tank with a reusable-media unit from our guide to the best HOB filters for 20-gallon tanks keeps long-term maintenance under $15/month."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a 20-gallon aquarium expensive to maintain per month?",
+      "a": "No. Across most US states, electricity, fish food, and water conditioner for a 20-gallon freshwater tank total $13 to $18 per month."
+    },
+    {
+      "q": "Can I put a 20-gallon tank on a regular dresser?",
+      "a": "A filled 20-gallon aquarium weighs roughly 225 pounds. Only use a solid wood piece with zero particleboard sag, or buy a dedicated steel aquarium stand."
+    }
+  ]
+}

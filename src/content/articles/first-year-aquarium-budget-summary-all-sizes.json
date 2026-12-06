@@ -1,0 +1,110 @@
+{
+  "id": 400,
+  "type": "informational",
+  "cluster": "cost-saving-troubleshooting",
+  "slug": "first-year-aquarium-budget-summary-all-sizes",
+  "title": "Complete First-Year Freshwater Aquarium Cost Summary (5–125 Gal)",
+  "metaTitle": "Complete First-Year Freshwater Aquarium Cost Summary",
+  "metaDescription": "Discover the yearly cost breakdown for maintaining a freshwater aquarium in the US, covering essentials and energy costs for tanks from 5 to 125 gallons.",
+  "primaryKeyword": "freshwater aquarium yearly cost",
+  "searchIntentSummary": "Educational cost and care guide answering freshwater aquarium yearly cost for US freshwater hobbyists",
+  "excerpt": "Setting up a freshwater aquarium can be a rewarding experience, but understanding the yearly costs is crucial. Dive into our detailed cost analysis for US hobbyists.",
+  "readTime": "8 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/first-year-aquarium-budget-summary-all-sizes.webp",
+  "imageAlt": "Freshwater aquarium setup with plants and fish",
+  "amazonProductFocus": "Fluval 207 307 low watt canister",
+  "targetTransactionalSlug": "best-energy-efficient-canisters-compared",
+  "relatedSlugs": [
+    "best-energy-efficient-canisters-compared",
+    "best-value-aquarium-starter-bundles-under-150",
+    "best-budget-equipment-upgrades-that-pay-back",
+    "best-quiet-low-wattage-gear-for-bedrooms"
+  ],
+  "keyTakeaways": [
+    "Initial setup costs range from $150 to $1,000+ depending on tank size.",
+    "Yearly maintenance costs average between $200 to $500.",
+    "Energy costs can add up to $50-$150 annually based on tank size and equipment."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding Initial Setup Costs",
+      "paragraphs": [
+        "The initial setup cost of a freshwater aquarium can vary significantly based on the size of the tank and the equipment you choose. For a small 5-gallon aquarium, you might spend around $150 to $300, while a larger 125-gallon setup can easily exceed $1,000. This includes the tank, filtration system, heater, substrate, decorations, and initial stock of fish.",
+        "For example, a quality canister filter like the Fluval 207 or 307, known for their energy efficiency, typically ranges from $100 to $200. This is a crucial investment as it ensures a clean and healthy environment for your aquatic life. Don't forget to factor in the cost of water conditioners, test kits, and food, which can add another $50 to $100 to your initial expenses."
+      ]
+    },
+    {
+      "heading": "Yearly Maintenance Costs",
+      "paragraphs": [
+        "Once your aquarium is set up, it's essential to consider the ongoing yearly maintenance costs. These include water changes, food, and replacement supplies such as filter media and water conditioners. On average, hobbyists can expect to spend between $200 to $500 annually on these items, depending on the size of the aquarium and the number of fish.",
+        "For example, a typical 55-gallon tank might require around $100 for food and $50 for water conditioners and test kits each year. Additionally, filter media replacements can cost around $30 annually, while other supplies may add another $20 to $50, depending on your specific needs."
+      ],
+      "bullets": [
+        "Water changes: $50-$100 per year",
+        "Fish food: $100-$200 per year",
+        "Filter media replacements: $30-$50 per year",
+        "Miscellaneous supplies: $20-$50 per year"
+      ]
+    },
+    {
+      "heading": "Energy Costs Breakdown",
+      "paragraphs": [
+        "Energy costs are another critical factor in the yearly cost of maintaining a freshwater aquarium. The average cost of electricity in the US is about $0.16 per kWh. The wattage of your equipment will significantly influence your energy bill. For instance, a Fluval 307 canister filter uses approximately 30 watts, while a standard heater for a 55-gallon tank might use around 200 watts.",
+        "To calculate the yearly energy cost, you can use the formula: (Wattage x Hours Used per Day x Days per Year) / 1000 x Cost per kWh. For a 55-gallon tank with a 200-watt heater running 24 hours a day and a 30-watt filter running for 12 hours, the yearly energy cost would be approximately $50-$150."
+      ],
+      "table": {
+        "headers": [
+          "Equipment",
+          "Wattage",
+          "Hours/Day",
+          "Yearly Cost (USD)"
+        ],
+        "rows": [
+          [
+            "Fluval 307 Canister",
+            "30W",
+            "12",
+            "$15"
+          ],
+          [
+            "55 Gallon Heater",
+            "200W",
+            "24",
+            "$80"
+          ],
+          [
+            "Lighting (LED)",
+            "20W",
+            "10",
+            "$12"
+          ],
+          [
+            "Total",
+            "",
+            "",
+            "$107"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Total Yearly Cost Summary",
+      "paragraphs": [
+        "When you combine the initial setup costs, yearly maintenance, and energy expenses, the total yearly cost for a freshwater aquarium can range widely. For a smaller aquarium, you might find yourself spending around $300 to $600 in the first year, while larger setups can easily reach $1,500 or more.",
+        "It's important to budget accordingly and consider these costs when planning your aquarium. Regular maintenance and careful monitoring of expenses can help ensure that your hobby remains enjoyable and sustainable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the average yearly cost of maintaining a freshwater aquarium?",
+      "a": "The average yearly cost ranges from $200 to $500, depending on tank size and fish stock."
+    },
+    {
+      "q": "How can I reduce my freshwater aquarium yearly cost?",
+      "a": "You can reduce costs by using energy-efficient equipment, buying in bulk for supplies, and maintaining your tank properly to minimize the need for replacements."
+    }
+  ]
+}

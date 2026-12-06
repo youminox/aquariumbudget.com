@@ -1,0 +1,100 @@
+{
+  "id": 21,
+  "type": "informational",
+  "cluster": "tank-sizes-setup-budgets",
+  "slug": "125-gallon-aquarium-setup-and-yearly-cost",
+  "title": "125-Gallon Freshwater Aquarium Cost: Initial & Year-1 Totals",
+  "metaTitle": "125-Gallon Freshwater Aquarium Cost Breakdown",
+  "metaDescription": "Discover the total costs of setting up a 125-gallon freshwater aquarium, including initial setup and first-year expenses for US hobbyists.",
+  "primaryKeyword": "125 gallon aquarium cost",
+  "searchIntentSummary": "Educational cost and care guide answering 125 gallon aquarium cost for US freshwater hobbyists",
+  "excerpt": "Considering a 125-gallon aquarium? This guide breaks down the costs involved in setup and maintenance for the first year, ensuring you’re well-prepared.",
+  "readTime": "6 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/125-gallon-aquarium-setup-and-yearly-cost.webp",
+  "imageAlt": "A 125-gallon freshwater aquarium setup with fish and plants",
+  "amazonProductFocus": "5 gallon glass aquarium kit",
+  "targetTransactionalSlug": "best-5-gallon-freshwater-aquarium-kits",
+  "relatedSlugs": [
+    "best-5-gallon-freshwater-aquarium-kits",
+    "best-10-gallon-freshwater-starter-kits",
+    "best-20-gallon-long-aquarium-kits",
+    "best-29-gallon-freshwater-aquarium-kits"
+  ],
+  "keyTakeaways": [
+    "Initial setup costs average around $1,200 to $1,500.",
+    "Monthly maintenance costs can reach approximately $30 to $50.",
+    "Total first-year expenses typically range from $1,500 to $2,000."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding the Initial Costs",
+      "paragraphs": [
+        "Setting up a 125-gallon freshwater aquarium involves several key components. The primary costs include the tank itself, filtration system, lighting, substrate, and decorations. On average, the cost of the aquarium tank alone can range from $400 to $600. A reliable filtration system is essential for maintaining water quality and can cost between $150 and $300, depending on the brand and efficiency.",
+        "Lighting is another critical aspect, especially for planted tanks. LED lighting systems can range from $100 to $250. Substrate, which varies based on the type of plants and fish you plan to keep, can add another $50 to $150. Lastly, decorations and plants can vary widely in cost, but budgeting around $100 to $200 is advisable."
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Estimated Cost (USD)"
+        ],
+        "rows": [
+          [
+            "125-Gallon Tank",
+            "$400 - $600"
+          ],
+          [
+            "Filtration System",
+            "$150 - $300"
+          ],
+          [
+            "Lighting",
+            "$100 - $250"
+          ],
+          [
+            "Substrate",
+            "$50 - $150"
+          ],
+          [
+            "Decorations/Plants",
+            "$100 - $200"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ongoing Monthly Costs",
+      "paragraphs": [
+        "Once your 125-gallon aquarium is set up, ongoing monthly costs will primarily consist of electricity, water, and maintenance supplies. The average electricity cost for running a 125-gallon tank, including filtration and lighting, is approximately $20 to $30 per month. This is based on an average consumption of around 200 watts and the US electricity rate of $0.16 per kWh.",
+        "In addition to electricity, you should factor in costs for water changes, which may add another $5 to $10 monthly, depending on your local water rates. Maintenance supplies such as water conditioners, test kits, and food can also add an additional $5 to $10 monthly, bringing total monthly expenses to around $30 to $50."
+      ],
+      "bullets": [
+        "Electricity: ~$20 - $30/month",
+        "Water changes: ~$5 - $10/month",
+        "Maintenance supplies: ~$5 - $10/month"
+      ]
+    },
+    {
+      "heading": "Total First-Year Costs",
+      "paragraphs": [
+        "When you combine the initial setup costs with the ongoing monthly expenses, the total first-year costs for a 125-gallon freshwater aquarium can range from $1,500 to $2,000. This includes the initial setup costs of approximately $1,200 to $1,500 and ongoing monthly costs averaging $30 to $50 over 12 months.",
+        "It's essential to consider these costs when planning your aquarium to ensure you can maintain it properly. Unexpected expenses can arise, such as equipment failures or health issues with your fish, so having a buffer in your budget is always a good idea."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the average cost of a 125-gallon aquarium?",
+      "a": "The average cost of a 125-gallon aquarium setup ranges from $1,200 to $1,500, depending on the equipment and materials chosen."
+    },
+    {
+      "q": "How much does it cost to maintain a 125-gallon aquarium monthly?",
+      "a": "Monthly maintenance costs for a 125-gallon aquarium typically range from $30 to $50, covering electricity, water changes, and supplies."
+    },
+    {
+      "q": "Are there any hidden costs in setting up a 125-gallon aquarium?",
+      "a": "Yes, potential hidden costs can include emergency repairs, fish health treatments, and additional equipment upgrades as your aquarium evolves."
+    }
+  ]
+}

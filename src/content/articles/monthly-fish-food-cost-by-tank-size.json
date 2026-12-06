@@ -1,0 +1,109 @@
+{
+  "id": 291,
+  "type": "informational",
+  "cluster": "fish-food-medications-care",
+  "slug": "monthly-fish-food-cost-by-tank-size",
+  "title": "How Much Does Fish Food Actually Cost Per Month? (5–125 Gal)",
+  "metaTitle": "Monthly Fish Food Cost: A Guide for Freshwater Hobbyists",
+  "metaDescription": "Discover the monthly fish food cost for your aquarium. Learn how to budget effectively for your fish's dietary needs based on tank size.",
+  "primaryKeyword": "monthly fish food cost",
+  "searchIntentSummary": "Educational cost and care guide answering monthly fish food cost for US freshwater hobbyists",
+  "excerpt": "Understanding the monthly fish food cost is crucial for every freshwater hobbyist. This guide breaks down expenses based on tank size and fish type.",
+  "readTime": "6 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/monthly-fish-food-cost-by-tank-size.webp",
+  "imageAlt": "Assorted fish food pellets and flakes for freshwater aquariums",
+  "amazonProductFocus": "Hikari Micro Pellets Fluval Bug Bites",
+  "targetTransactionalSlug": "best-tropical-fish-pellets-and-flakes",
+  "relatedSlugs": [
+    "best-tropical-fish-pellets-and-flakes",
+    "best-sinking-wafers-for-bottom-dwellers",
+    "best-betta-fish-pellets-high-protein",
+    "best-automatic-fish-feeders-for-vacations"
+  ],
+  "keyTakeaways": [
+    "Average monthly fish food cost ranges from $10 to $50 depending on tank size.",
+    "Smaller tanks (5-20 gallons) typically require 1-2 ounces of food per month.",
+    "Larger tanks (50-125 gallons) may need up to 8 ounces or more monthly."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding Monthly Fish Food Costs",
+      "paragraphs": [
+        "The monthly fish food cost varies significantly based on the size of your aquarium and the type of fish you keep. Freshwater fish require a balanced diet, and the cost of food can add up over time. For hobbyists, budgeting for fish food is essential to ensure the health and happiness of your aquatic pets.",
+        "On average, a 5 to 125-gallon tank can expect to spend between $10 and $50 per month on fish food. This cost will depend on the number of fish, their dietary needs, and the specific types of food you choose, such as pellets, flakes, or frozen food."
+      ],
+      "bullets": [
+        "Consider your fish's dietary needs when budgeting.",
+        "Different food types have varying costs.",
+        "Buying in bulk can save money over time."
+      ]
+    },
+    {
+      "heading": "Cost Breakdown by Tank Size",
+      "paragraphs": [
+        "To give you a clearer picture, let’s break down the monthly fish food cost based on tank size. For smaller tanks, such as those between 5-20 gallons, you might find that 1-2 ounces of food per month is sufficient. This could cost around $10 to $15, depending on the brand and type of food you select.",
+        "For medium-sized tanks (20-50 gallons), you might need 3-5 ounces of food monthly, which could range from $15 to $30. Larger tanks (50-125 gallons) often require 6-8 ounces or more, leading to monthly costs of $30 to $50 or higher. It's crucial to adjust your budget according to the specific needs of your fish."
+      ],
+      "table": {
+        "headers": [
+          "Tank Size (Gallons)",
+          "Monthly Food Amount (Ounces)",
+          "Estimated Cost (USD)"
+        ],
+        "rows": [
+          [
+            "5-20",
+            "1-2",
+            "$10-$15"
+          ],
+          [
+            "20-50",
+            "3-5",
+            "$15-$30"
+          ],
+          [
+            "50-125",
+            "6-8+",
+            "$30-$50"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Choosing the Right Fish Food",
+      "paragraphs": [
+        "When selecting fish food, consider the nutritional needs of your fish species. For example, Hikari Micro Pellets and Fluval Bug Bites are popular choices among hobbyists for their high-quality ingredients and balanced nutrition. While these products may come at a premium price, they can contribute to the long-term health of your fish, potentially reducing other costs related to fish health.",
+        "It's also worth noting that some fish require specialized diets, which can affect your monthly fish food cost. For instance, carnivorous species may require higher-protein foods, which can be more expensive than standard flakes or pellets."
+      ],
+      "bullets": [
+        "Research your fish species' dietary needs.",
+        "Consider high-quality brands for better nutrition.",
+        "Specialized diets may increase food costs."
+      ]
+    },
+    {
+      "heading": "Tips for Reducing Monthly Fish Food Costs",
+      "paragraphs": [
+        "To manage your monthly fish food cost effectively, consider buying in bulk. Many brands offer discounts for larger quantities, which can significantly lower your overall expenses. Additionally, using an automatic fish feeder can help control portions and reduce waste, ensuring you’re not overfeeding your fish.",
+        "Another tip is to explore different types of food. While pellets and flakes are common, frozen or freeze-dried options can sometimes be more economical and provide variety in your fish's diet. Always check for sales or promotions at local pet stores or online retailers to find the best deals."
+      ],
+      "bullets": [
+        "Buy in bulk for savings.",
+        "Use automatic feeders to control portions.",
+        "Look for sales and promotions."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How often should I feed my fish?",
+      "a": "Most freshwater fish should be fed once or twice a day, with only as much food as they can consume in 2-3 minutes."
+    },
+    {
+      "q": "Can I mix different types of fish food?",
+      "a": "Yes, mixing different types of fish food can provide a balanced diet, but ensure that all food types meet the nutritional needs of your fish."
+    }
+  ]
+}

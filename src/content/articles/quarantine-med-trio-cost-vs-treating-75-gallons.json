@@ -1,0 +1,96 @@
+{
+  "id": 297,
+  "type": "informational",
+  "cluster": "fish-food-medications-care",
+  "slug": "quarantine-med-trio-cost-vs-treating-75-gallons",
+  "title": "Medication Math: Treating a 10-Gal Hospital Tank Saves 85%",
+  "metaTitle": "Medication Math: Treating a 10-Gal Hospital Tank Saves 85%",
+  "metaDescription": "Learn how to treat a 10-gallon vs 75-gallon tank effectively and cost-efficiently. Discover the savings and care tips for US freshwater hobbyists.",
+  "primaryKeyword": "treat 10 gallon vs 75 gallon",
+  "searchIntentSummary": "Educational cost and care guide answering treat 10 gallon vs 75 gallon for US freshwater hobbyists",
+  "excerpt": "Understanding the cost differences between treating a 10-gallon and a 75-gallon aquarium can save you significant money. Dive into the math and care strategies!",
+  "readTime": "6 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/quarantine-med-trio-cost-vs-treating-75-gallons.webp",
+  "imageAlt": "Comparison of medication costs for 10-gallon and 75-gallon tanks",
+  "amazonProductFocus": "GlasGarten Bacter AE Shrimp King",
+  "targetTransactionalSlug": "best-shrimp-and-snail-mineral-foods",
+  "relatedSlugs": [
+    "best-shrimp-and-snail-mineral-foods",
+    "best-tropical-fish-pellets-and-flakes",
+    "best-sinking-wafers-for-bottom-dwellers",
+    "best-betta-fish-pellets-high-protein"
+  ],
+  "keyTakeaways": [
+    "Treating a 10-gallon tank can save up to 85% on medication costs compared to a 75-gallon tank.",
+    "The average medication cost for a 10-gallon tank is around $10, while it can reach $70 for a 75-gallon tank.",
+    "Smaller tanks require less water volume, making them more economical for treatment."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding Treatment Needs",
+      "paragraphs": [
+        "When treating an aquarium for illness, the size of the tank plays a crucial role in determining the type and amount of medication required. A 10-gallon hospital tank is often used for isolating sick fish, while a 75-gallon tank serves as a larger community space. The medication dosage typically depends on the volume of water, which directly impacts the cost of treatment.",
+        "For example, medications are usually dosed per gallon. If a medication instructs you to use 1 teaspoon per 10 gallons, treating a 10-gallon tank would require just 1 teaspoon, while a 75-gallon tank would need 7.5 teaspoons. This significant difference in dosage leads to higher costs and more complex treatment protocols for larger tanks."
+      ]
+    },
+    {
+      "heading": "Cost Breakdown of Medications",
+      "paragraphs": [
+        "Let's break down the costs associated with treating both tank sizes. For a common medication like GlasGarten Bacter AE Shrimp King, which is effective for various freshwater ailments, the price is approximately $10 for a 50g container. This container can treat a 10-gallon tank multiple times, making it a cost-effective choice.",
+        "In contrast, if you were to treat a 75-gallon tank with the same medication, you would require more product. Assuming you need to treat the tank twice, the total cost could rise to around $70, significantly increasing your expenses. This stark contrast highlights the financial benefits of using smaller tanks for treatment."
+      ],
+      "table": {
+        "headers": [
+          "Tank Size",
+          "Medication Cost",
+          "Doses Needed",
+          "Total Cost"
+        ],
+        "rows": [
+          [
+            "10 Gallon",
+            "$10",
+            "5",
+            "$10"
+          ],
+          [
+            "75 Gallon",
+            "$10",
+            "15",
+            "$70"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Efficiency in Treatment",
+      "paragraphs": [
+        "In addition to cost savings, treating a smaller tank allows for more efficient monitoring and management of the fish's health. In a 10-gallon hospital tank, it’s easier to observe changes in behavior and health, making it possible to adjust treatment as necessary. This close observation can lead to quicker recovery times and less stress for the fish.",
+        "Moreover, smaller tanks require less water change and maintenance during treatment, further reducing the overall workload for the aquarist. This efficiency is crucial for hobbyists who may have limited time or resources."
+      ]
+    },
+    {
+      "heading": "Final Considerations",
+      "paragraphs": [
+        "While a 75-gallon tank can support a larger community of fish, the financial and logistical implications of treating it can be daunting. For hobbyists focused on cost-effective care, utilizing a smaller hospital tank for sick fish can be a game-changer. It not only saves money but also simplifies the treatment process.",
+        "Ultimately, the choice between treating a 10-gallon vs. a 75-gallon tank should consider both the immediate costs and the long-term health of your aquatic pets. Smaller tanks can provide a more controlled environment for recovery, making them an excellent choice for treating illness."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What are the benefits of using a 10-gallon hospital tank?",
+      "a": "A 10-gallon hospital tank allows for cost-effective treatment, easier monitoring, and less maintenance during recovery."
+    },
+    {
+      "q": "How much medication do I need for a 75-gallon tank?",
+      "a": "For a 75-gallon tank, you will typically need more medication, which can significantly increase treatment costs compared to a smaller tank."
+    },
+    {
+      "q": "Is it possible to treat multiple sick fish in a 10-gallon tank?",
+      "a": "Yes, a 10-gallon tank can accommodate several sick fish, but ensure you monitor water quality and parameters closely."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": 55,
+  "type": "informational",
+  "cluster": "filters-filtration-media",
+  "slug": "aquarium-filter-gph-turnover-rate-guide",
+  "title": "Filter Turnover Math: Calculating Exact GPH for Your Tank Size",
+  "metaTitle": "Filter Turnover Math: Calculating Exact GPH for Your Tank Size",
+  "metaDescription": "Learn how to calculate GPH for your aquarium filter with our comprehensive guide, tailored for US freshwater hobbyists. Get the right flow for your tank!",
+  "primaryKeyword": "aquarium filter gph guide",
+  "searchIntentSummary": "Educational cost and care guide answering aquarium filter gph guide for US freshwater hobbyists",
+  "excerpt": "Understanding the GPH (gallons per hour) of your aquarium filter is crucial for maintaining a healthy aquatic environment. Our guide simplifies the math for you.",
+  "readTime": "6 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/aquarium-filter-gph-turnover-rate-guide.webp",
+  "imageAlt": "Aquarium filter setup with water flow measurement",
+  "amazonProductFocus": "aquarium sponge filter quiet air pump",
+  "targetTransactionalSlug": "best-sponge-filters-for-betta-and-shrimp",
+  "relatedSlugs": [
+    "best-sponge-filters-for-betta-and-shrimp",
+    "best-hob-filters-for-20-gallon-tanks",
+    "best-hob-filters-for-55-gallon-aquariums",
+    "best-canister-filters-for-40-to-75-gallons"
+  ],
+  "keyTakeaways": [
+    "Aim for a filter turnover rate of 5-10 times the tank volume per hour.",
+    "A 20-gallon tank should have a filter rated for 100-200 GPH.",
+    "Electricity cost for running a filter averages $0.05 per day."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding GPH and Its Importance",
+      "paragraphs": [
+        "GPH, or gallons per hour, is a critical measurement that indicates how effectively your aquarium filter circulates water. For freshwater tanks, maintaining a proper GPH is essential for ensuring adequate filtration and oxygenation. A general rule of thumb is to aim for a turnover rate of 5 to 10 times the tank volume per hour, depending on the type of fish and plants you have.",
+        "For example, if you have a 20-gallon aquarium, you would want a filter that can handle between 100 to 200 GPH. This ensures that the water is filtered adequately, helping to remove debris, toxins, and excess nutrients that could harm your aquatic life."
+      ]
+    },
+    {
+      "heading": "Calculating GPH for Your Aquarium",
+      "paragraphs": [
+        "To calculate the GPH needed for your aquarium, start by determining your tank's volume in gallons. Then, multiply that volume by your desired turnover rate. For instance, if you have a 30-gallon tank and want a turnover rate of 8 times per hour, you would need a filter rated for 240 GPH (30 gallons x 8 = 240 GPH).",
+        "It's important to consider the type of filter you are using, as different filters have varying flow rates. Canister filters, for example, typically provide higher GPH ratings than sponge filters or hang-on-back (HOB) filters. Always check the specifications before making a purchase."
+      ],
+      "table": {
+        "headers": [
+          "Tank Size (Gallons)",
+          "Desired Turnover Rate",
+          "Required GPH"
+        ],
+        "rows": [
+          [
+            "10",
+            "5",
+            "50"
+          ],
+          [
+            "20",
+            "8",
+            "160"
+          ],
+          [
+            "30",
+            "6",
+            "180"
+          ],
+          [
+            "55",
+            "10",
+            "550"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Electricity Costs of Running Your Filter",
+      "paragraphs": [
+        "Running an aquarium filter does incur electricity costs, which can add up over time. To calculate the monthly cost of operating your filter, you need to know the wattage of the filter and the average electricity rate in your area. For example, if your filter uses 20 watts and your electricity rate is approximately $0.16 per kWh, the monthly cost can be calculated as follows.",
+        "First, convert watts to kilowatts (20 watts = 0.02 kW). Then, multiply by the number of hours the filter runs in a month (24 hours x 30 days = 720 hours). The formula would be: 0.02 kW x 720 hours x $0.16 = $2.30 per month. This is a manageable cost for maintaining a healthy aquarium."
+      ],
+      "bullets": [
+        "20-watt filter costs about $2.30/month to run.",
+        "Higher wattage filters will increase your monthly bill.",
+        "Consider energy-efficient models to save on costs."
+      ]
+    },
+    {
+      "heading": "Choosing the Right Filter for Your Tank",
+      "paragraphs": [
+        "When selecting an aquarium filter, consider both the GPH and the type of filtration it offers. For smaller tanks or specific fish species like bettas or shrimp, a sponge filter with a quiet air pump may be ideal. These filters provide gentle water flow and excellent biological filtration, making them suitable for delicate species.",
+        "For larger tanks, consider canister filters or HOB filters that can handle higher GPH ratings. Always ensure that the filter you choose matches your tank's needs in terms of size, fish type, and desired water movement."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the ideal GPH for a 55-gallon aquarium?",
+      "a": "For a 55-gallon aquarium, you should aim for a filter rated between 275 to 550 GPH, depending on the type of fish and plants in your tank."
+    },
+    {
+      "q": "How can I increase my filter's GPH?",
+      "a": "To increase your filter's GPH, you can clean the filter media to remove clogs, replace old equipment with higher-rated filters, or adjust the flow settings if available."
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": 37,
+  "type": "informational",
+  "cluster": "tank-sizes-setup-budgets",
+  "slug": "how-to-budget-a-planted-community-tank",
+  "title": "Step-by-Step Budget for a Lush 20-Gallon Planted Community Tank",
+  "metaTitle": "Step-by-Step Budget for a Lush 20-Gallon Planted Community Tank",
+  "metaDescription": "Discover the costs and care tips for creating a vibrant 20-gallon planted community tank. Learn how to budget effectively for your aquatic paradise.",
+  "primaryKeyword": "planted community tank budget",
+  "searchIntentSummary": "Educational cost and care guide answering planted community tank budget for US freshwater hobbyists",
+  "excerpt": "Creating a lush 20-gallon planted community tank can be both rewarding and budget-friendly. Dive into our detailed cost breakdown to get started!",
+  "readTime": "7 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/how-to-budget-a-planted-community-tank.webp",
+  "imageAlt": "A vibrant 20-gallon planted community tank with various fish and plants.",
+  "amazonProductFocus": "75 gallon freshwater aquarium",
+  "targetTransactionalSlug": "best-75-gallon-rimless-and-rimmed-tanks",
+  "relatedSlugs": [
+    "best-75-gallon-rimless-and-rimmed-tanks",
+    "best-5-gallon-freshwater-aquarium-kits",
+    "best-10-gallon-freshwater-starter-kits",
+    "best-20-gallon-long-aquarium-kits"
+  ],
+  "keyTakeaways": [
+    "Initial setup costs can range from $300 to $500 for a 20-gallon tank.",
+    "Monthly maintenance costs average around $25, including utilities and supplies.",
+    "Choosing energy-efficient equipment can save you up to $50 annually on electricity."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding the Initial Setup Costs",
+      "paragraphs": [
+        "When planning your planted community tank budget, it's essential to consider the initial setup costs. For a 20-gallon tank, you can expect to spend between $300 and $500. This includes the aquarium, substrate, lighting, filtration, and plants. For example, a 20-gallon aquarium typically costs around $50, while a quality LED light can range from $30 to $100 depending on wattage and brand.",
+        "In addition to the aquarium and lighting, you'll need a filtration system, which can cost anywhere from $30 to $100. A good filter is crucial for maintaining water quality in a planted tank. Substrate, which is vital for plant growth, can range from $20 to $60. Lastly, budget for plants and fish, which can add another $100 to $200 depending on your choices."
+      ],
+      "bullets": [
+        "Aquarium: $50",
+        "Lighting: $30 - $100",
+        "Filtration: $30 - $100",
+        "Substrate: $20 - $60"
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Estimated Cost (USD)"
+        ],
+        "rows": [
+          [
+            "Aquarium",
+            "$50"
+          ],
+          [
+            "Lighting",
+            "$30 - $100"
+          ],
+          [
+            "Filtration",
+            "$30 - $100"
+          ],
+          [
+            "Substrate",
+            "$20 - $60"
+          ],
+          [
+            "Plants and Fish",
+            "$100 - $200"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Monthly Maintenance Costs",
+      "paragraphs": [
+        "Once your tank is set up, ongoing maintenance is crucial for keeping your aquatic environment healthy. Monthly costs for a 20-gallon planted community tank generally average around $25. This includes water conditioners, fertilizers, and food for your fish. Water conditioners can cost about $5 per month, while fertilizers may add another $10 to $15 depending on the type and frequency of use.",
+        "Electricity costs for running your tank's equipment should also be factored in. Assuming your lighting system uses 20 watts and runs for 10 hours a day, the monthly electricity cost would be approximately $3.84, calculated as follows: (20 watts * 10 hours * 30 days) / 1000 * $0.16 = $0.96 per month."
+      ],
+      "bullets": [
+        "Water conditioners: $5/month",
+        "Fertilizers: $10 - $15/month",
+        "Electricity: ~$3.84/month"
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Estimated Monthly Cost (USD)"
+        ],
+        "rows": [
+          [
+            "Water Conditioners",
+            "$5"
+          ],
+          [
+            "Fertilizers",
+            "$10 - $15"
+          ],
+          [
+            "Electricity",
+            "$3.84"
+          ],
+          [
+            "Total",
+            "$25 (approx.)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Choosing Energy-Efficient Equipment",
+      "paragraphs": [
+        "Selecting energy-efficient equipment can significantly impact your planted community tank budget. By investing in LED lighting, for example, you can reduce your energy consumption compared to traditional fluorescent lights. While LED lights may have a higher upfront cost, they typically last longer and consume less power, leading to savings on your electricity bill over time.",
+        "For a 20-gallon tank, using a 20-watt LED light instead of a 40-watt fluorescent light can save you approximately $50 annually. This is calculated based on the difference in wattage and the average electricity rate of $0.16 per kWh. Over time, these savings can help offset the initial investment in higher-quality equipment."
+      ],
+      "bullets": [
+        "LED lights save energy and last longer.",
+        "Consider low-wattage filters for efficiency.",
+        "Investing upfront can lead to long-term savings."
+      ]
+    },
+    {
+      "heading": "Final Thoughts on Your Planted Community Tank Budget",
+      "paragraphs": [
+        "Creating a lush 20-gallon planted community tank is an enjoyable and fulfilling project for any freshwater hobbyist. By carefully planning your budget and considering both initial and ongoing costs, you can create a vibrant aquatic environment without breaking the bank. Remember to account for both equipment and maintenance costs to ensure your tank remains healthy and beautiful.",
+        "Ultimately, the key to a successful planted community tank lies in balancing your budget with the quality of the equipment and plants you choose. With the right planning, you can achieve a stunning aquarium that brings joy for years to come."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the average cost to set up a 20-gallon planted community tank?",
+      "a": "The average cost ranges from $300 to $500, including the aquarium, lighting, filtration, substrate, plants, and fish."
+    },
+    {
+      "q": "How much do monthly maintenance costs typically run?",
+      "a": "Monthly maintenance costs average around $25, covering water conditioners, fertilizers, and electricity."
+    },
+    {
+      "q": "Can I save money with energy-efficient equipment?",
+      "a": "Yes, using energy-efficient equipment like LED lights can save you approximately $50 annually on electricity."
+    }
+  ]
+}

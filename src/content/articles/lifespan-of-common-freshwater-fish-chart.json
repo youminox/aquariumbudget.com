@@ -1,0 +1,116 @@
+{
+  "id": 273,
+  "type": "informational",
+  "cluster": "fish-invertebrate-stocking",
+  "slug": "lifespan-of-common-freshwater-fish-chart",
+  "title": "Freshwater Fish Lifespans: 2-Year Bettas vs 15-Year Goldfish",
+  "metaTitle": "Freshwater Fish Lifespan: Bettas vs Goldfish",
+  "metaDescription": "Explore the lifespans of freshwater fish like Bettas and Goldfish, and learn how to care for them effectively.",
+  "primaryKeyword": "freshwater fish lifespan",
+  "searchIntentSummary": "Educational cost and care guide answering freshwater fish lifespan for US freshwater hobbyists",
+  "excerpt": "Understanding the lifespan of your freshwater fish is crucial for their care. This guide compares Bettas and Goldfish to help you make informed decisions.",
+  "readTime": "6 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/lifespan-of-common-freshwater-fish-chart.webp",
+  "imageAlt": "A Betta fish and a Goldfish swimming in an aquarium.",
+  "amazonProductFocus": "fancy goldfish canister filter sinking pellets",
+  "targetTransactionalSlug": "best-filtration-and-food-for-fancy-goldfish",
+  "relatedSlugs": [
+    "best-filtration-and-food-for-fancy-goldfish",
+    "best-starter-kit-gear-for-betta-fish",
+    "best-equipment-for-neocaridina-shrimp-tanks",
+    "best-gear-for-african-cichlid-rock-tanks"
+  ],
+  "keyTakeaways": [
+    "Bettas typically live 2-4 years, while Goldfish can live up to 15 years.",
+    "Proper care, tank size, and filtration can significantly impact fish lifespan.",
+    "Investing in quality food and equipment can enhance your fish's health and longevity."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding Freshwater Fish Lifespan",
+      "paragraphs": [
+        "The lifespan of freshwater fish varies widely among species, with factors such as genetics, environment, and care playing crucial roles. For instance, Betta fish, known for their vibrant colors and personality, typically have a lifespan of 2 to 4 years. In contrast, Goldfish, often seen as a staple in home aquariums, can live for 10 to 15 years or even longer with optimal care.",
+        "This significant difference in lifespan highlights the importance of understanding the specific needs and care requirements of each species. Factors such as tank size, water quality, and diet can all influence how long your fish will thrive."
+      ],
+      "bullets": [
+        "Bettas: 2-4 years",
+        "Goldfish: 10-15 years",
+        "Lifespan influenced by care and environment"
+      ]
+    },
+    {
+      "heading": "Factors Influencing Lifespan",
+      "paragraphs": [
+        "Several key factors can impact the lifespan of freshwater fish. First and foremost is tank size. Bettas require at least a 5-gallon tank to thrive, while Goldfish need a minimum of 20 gallons due to their potential size and waste production. Proper filtration is also essential; a canister filter that can handle at least 5 times the tank volume per hour is recommended for Goldfish to maintain water quality.",
+        "Diet plays a vital role as well. High-quality sinking pellets designed for Goldfish provide essential nutrients and can help them reach their full lifespan. Conversely, Bettas benefit from a varied diet that includes high-protein foods to support their shorter lifespan."
+      ],
+      "bullets": [
+        "Tank size: Minimum 5 gallons for Bettas, 20 gallons for Goldfish",
+        "Filtration: Canister filters recommended for Goldfish",
+        "Diet: Quality food impacts health and lifespan"
+      ],
+      "table": {
+        "headers": [
+          "Fish Species",
+          "Lifespan (Years)",
+          "Tank Size (Gallons)",
+          "Filtration Recommendation"
+        ],
+        "rows": [
+          [
+            "Betta",
+            "2-4",
+            "5",
+            "Standard filter"
+          ],
+          [
+            "Goldfish",
+            "10-15",
+            "20",
+            "Canister filter (5x tank volume)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cost Considerations for Fish Care",
+      "paragraphs": [
+        "Caring for freshwater fish involves various costs, from initial setup to ongoing maintenance. For instance, a quality 20-gallon tank setup for Goldfish can range from $150 to $300, depending on the equipment you choose. This includes the tank, filtration system, heater, and decorations. Bettas, being smaller, can be set up for around $50 to $100, but their needs should not be underestimated.",
+        "Additionally, consider the cost of food. A bag of high-quality sinking pellets for Goldfish can cost around $15 and last several months, while Betta food may cost around $10 for a similar duration. Regular maintenance, including water testing kits and replacement filter media, should also be factored into your budget."
+      ],
+      "bullets": [
+        "Goldfish setup: $150-$300",
+        "Betta setup: $50-$100",
+        "Food costs: $10-$15 every few months"
+      ]
+    },
+    {
+      "heading": "Maximizing Lifespan Through Care",
+      "paragraphs": [
+        "To maximize the lifespan of your freshwater fish, it's essential to provide a stable and healthy environment. Regular water changes, ideally 25% weekly for Goldfish and 10% for Bettas, help maintain water quality. Monitoring water parameters such as pH, ammonia, and nitrate levels is crucial for preventing health issues.",
+        "Additionally, providing enrichment in the tank, such as plants and hiding spots, can reduce stress for both species, contributing to their overall well-being. Always research specific care requirements for your fish to ensure they live a long, healthy life."
+      ],
+      "bullets": [
+        "Regular water changes: 25% weekly for Goldfish",
+        "Monitor water parameters: pH, ammonia, nitrate",
+        "Provide tank enrichment: plants and hiding spots"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How can I extend the lifespan of my Betta fish?",
+      "a": "To extend your Betta's lifespan, provide a proper tank size (at least 5 gallons), maintain water quality, and feed a balanced diet."
+    },
+    {
+      "q": "What is the best food for Goldfish to ensure longevity?",
+      "a": "High-quality sinking pellets designed for Goldfish are ideal, as they provide essential nutrients for their health and longevity."
+    },
+    {
+      "q": "Do Goldfish really live longer than Bettas?",
+      "a": "Yes, Goldfish can live 10-15 years with proper care, while Bettas typically live 2-4 years."
+    }
+  ]
+}

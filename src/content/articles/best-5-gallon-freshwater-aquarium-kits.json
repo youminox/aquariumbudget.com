@@ -1,0 +1,163 @@
+{
+  "id": 1,
+  "type": "transactional",
+  "cluster": "tank-sizes-setup-budgets",
+  "slug": "best-5-gallon-freshwater-aquarium-kits",
+  "title": "Best 5-Gallon Freshwater Aquarium Kits for Desktop Budgets",
+  "metaTitle": "Best 5 Gallon Aquarium Kit for Budget Hobbyists",
+  "metaDescription": "Explore the top 5 gallon aquarium kits available on Amazon. Compare prices, specs, and features to find the best fit for your freshwater setup.",
+  "primaryKeyword": "best 5 gallon aquarium kit",
+  "searchIntentSummary": "Commercial buyer's guide and Amazon comparison for best 5 gallon aquarium kit",
+  "excerpt": "Looking for the best 5 gallon aquarium kit? Dive into our comprehensive guide comparing top models to help you make an informed purchase for your aquatic setup.",
+  "readTime": "6 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/best-5-gallon-freshwater-aquarium-kits.webp",
+  "imageAlt": "Various 5 gallon aquarium kits displayed on a table",
+  "amazonProductFocus": "5 gallon glass aquarium kit",
+  "targetTransactionalSlug": "best-5-gallon-freshwater-aquarium-kits",
+  "relatedSlugs": [
+    "best-10-gallon-freshwater-starter-kits",
+    "best-20-gallon-long-aquarium-kits",
+    "best-29-gallon-freshwater-aquarium-kits"
+  ],
+  "keyTakeaways": [
+    "Prices range from $50 to $150 for quality kits.",
+    "Most kits come with essential equipment like filters and lights.",
+    "Average wattage for lighting is around 10-15 watts."
+  ],
+  "sections": [
+    {
+      "heading": "Why Choose a 5 Gallon Aquarium Kit?",
+      "paragraphs": [
+        "A 5 gallon aquarium kit is an excellent choice for beginners and those with limited space. These compact tanks are perfect for desktops or small living areas, allowing you to enjoy the beauty of aquatic life without the commitment of larger setups.",
+        "These kits typically include essential equipment such as a filter, heater, and lighting, making it easier for newcomers to start their aquarium journey. Additionally, the smaller size means lower maintenance and operational costs, making them budget-friendly."
+      ],
+      "bullets": [
+        "Ideal for small spaces",
+        "Lower maintenance requirements",
+        "Complete kits simplify setup"
+      ]
+    },
+    {
+      "heading": "Comparing the Best 5 Gallon Aquarium Kits",
+      "paragraphs": [
+        "When selecting the best 5 gallon aquarium kit, consider factors such as price, wattage, and included equipment. Below is a comparison of popular models available on Amazon, helping you make an informed decision based on your needs and budget.",
+        "Each of these kits offers unique features, so it’s essential to weigh the pros and cons to find the best fit for your aquatic environment."
+      ],
+      "table": {
+        "headers": [
+          "Model",
+          "Price",
+          "Wattage",
+          "Included Equipment"
+        ],
+        "rows": [
+          [
+            "Aqueon LED 5 Gallon Kit",
+            "$79.99",
+            "15W",
+            "Filter, LED Light, Heater"
+          ],
+          [
+            "Tetra ColorFusion 5 Gallon Kit",
+            "$69.99",
+            "10W",
+            "Filter, LED Light"
+          ],
+          [
+            "Fluval Spec V 5 Gallon Kit",
+            "$149.99",
+            "20W",
+            "Filter, LED Light, Heater"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Top Picks for 5 Gallon Aquarium Kits",
+      "paragraphs": [
+        "Here are our top three picks for the best 5 gallon aquarium kits based on performance, features, and customer reviews. Each option is tailored to different needs and budgets, ensuring you find the perfect match for your aquarium setup.",
+        "Whether you're looking for a budget-friendly option or a more feature-rich aquarium, these selections have you covered."
+      ],
+      "bullets": [
+        "Consider your space and aesthetic preferences.",
+        "Check for warranty and customer support.",
+        "Look for kits with energy-efficient lighting."
+      ]
+    }
+  ],
+  "commercialPicks": [
+    {
+      "rank": 1,
+      "badge": "Best Overall",
+      "name": "Aqueon LED 5 Gallon Kit",
+      "bestFor": "Beginner hobbyists",
+      "priceRange": "$79.99",
+      "wattageOrSpec": "15W LED light",
+      "pros": [
+        "Includes a heater and filter for easy setup.",
+        "Energy-efficient LED lighting.",
+        "Stylish design fits well in any space."
+      ],
+      "cons": [
+        "Limited color options for the tank."
+      ],
+      "amazonQuery": "Aqueon LED 5 Gallon Kit"
+    },
+    {
+      "rank": 2,
+      "badge": "Best Value",
+      "name": "Tetra ColorFusion 5 Gallon Kit",
+      "bestFor": "Budget-conscious buyers",
+      "priceRange": "$69.99",
+      "wattageOrSpec": "10W LED light",
+      "pros": [
+        "Affordable price point.",
+        "Colorful LED lighting enhances aesthetics.",
+        "Easy to set up and maintain."
+      ],
+      "cons": [
+        "No heater included."
+      ],
+      "amazonQuery": "Tetra ColorFusion 5 Gallon Kit"
+    },
+    {
+      "rank": 3,
+      "badge": "Best Premium",
+      "name": "Fluval Spec V 5 Gallon Kit",
+      "bestFor": "Advanced aquarists",
+      "priceRange": "$149.99",
+      "wattageOrSpec": "20W LED light",
+      "pros": [
+        "High-quality build and design.",
+        "Advanced filtration system for better water quality.",
+        "Includes a heater for temperature control."
+      ],
+      "cons": [
+        "Higher price point may not suit all budgets."
+      ],
+      "amazonQuery": "Fluval Spec V 5 Gallon Kit"
+    }
+  ],
+  "buyersGuideChecklist": [
+    "Determine your budget and space availability.",
+    "Check for included equipment like filters and heaters.",
+    "Read customer reviews for insights on performance.",
+    "Consider energy efficiency and operating costs."
+  ],
+  "faqs": [
+    {
+      "q": "What fish can I keep in a 5 gallon aquarium?",
+      "a": "Small fish like bettas, guppies, and neon tetras are ideal for a 5 gallon aquarium."
+    },
+    {
+      "q": "How often should I change the water in my 5 gallon tank?",
+      "a": "It's recommended to change 10-20% of the water weekly to maintain water quality."
+    },
+    {
+      "q": "Do I need a heater for my 5 gallon aquarium?",
+      "a": "A heater is recommended if you plan to keep tropical fish that require warmer water temperatures."
+    }
+  ]
+}

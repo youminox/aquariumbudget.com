@@ -1,0 +1,101 @@
+{
+  "id": 158,
+  "type": "informational",
+  "cluster": "led-lighting-planted-tanks",
+  "slug": "stem-plant-propagation-to-fill-big-tanks",
+  "title": "Propagating Stem Plants to Fill a 55-Gallon Tank for Under $25",
+  "metaTitle": "Propagate Stem Plants to Fill a 55-Gallon Tank for Under $25",
+  "metaDescription": "Learn how to propagate stem plants and fill a 55-gallon tank for under $25. Discover cost-effective methods for US freshwater hobbyists.",
+  "primaryKeyword": "propagate stem plants save money",
+  "searchIntentSummary": "Educational cost and care guide answering propagate stem plants save money for US freshwater hobbyists",
+  "excerpt": "Discover how propagating stem plants can save you money while creating a lush 55-gallon aquarium. This guide breaks down the costs and methods involved.",
+  "readTime": "6 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/stem-plant-propagation-to-fill-big-tanks.webp",
+  "imageAlt": "A thriving 55-gallon aquarium filled with propagated stem plants.",
+  "amazonProductFocus": "aquarium CO2 regulator solenoid kit",
+  "targetTransactionalSlug": "best-low-tech-planted-tank-co2-kits",
+  "relatedSlugs": [
+    "best-low-tech-planted-tank-co2-kits",
+    "best-budget-led-lights-for-10-to-20-gallon-tanks",
+    "best-led-lights-for-55-and-75-gallon-tanks",
+    "best-planted-tank-led-lights-high-par"
+  ],
+  "keyTakeaways": [
+    "Propagating stem plants can cost as little as $0.50 per stem.",
+    "Filling a 55-gallon tank can be achieved for under $25.",
+    "Using CO2 kits can enhance growth, costing around $20."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding Stem Plant Propagation",
+      "paragraphs": [
+        "Stem plants are a popular choice for freshwater aquariums due to their fast growth and ability to thrive in various conditions. Propagating these plants involves taking cuttings from healthy stems and replanting them, which can significantly reduce the cost of stocking your tank. Instead of purchasing multiple plants, you can create a lush environment by propagating a few healthy specimens.",
+        "For example, if you start with just 5 stems of a fast-growing plant like Hygrophila polysperma, each stem can produce multiple cuttings. With proper care, you could easily propagate 20-30 new plants in just a few weeks, all from your initial investment."
+      ],
+      "bullets": [
+        "Fast-growing stem plants include Hygrophila, Bacopa, and Rotala.",
+        "Each stem can yield 2-3 new plants through cuttings.",
+        "Healthy plants thrive with proper lighting and CO2 supplementation."
+      ]
+    },
+    {
+      "heading": "Cost Breakdown for Propagating Stem Plants",
+      "paragraphs": [
+        "To fill a 55-gallon tank, you can start with a minimal investment. Assuming each stem costs about $0.50, purchasing 5 stems will set you back only $2.50. As these plants grow, you can propagate them to fill your tank without the need for additional purchases. This is a significant saving compared to buying fully grown plants, which can range from $5 to $15 each.",
+        "Additionally, consider the costs associated with lighting and CO2 supplementation. A low-tech CO2 regulator solenoid kit can be found for around $20, which will help enhance growth rates and overall plant health. The investment in CO2 will yield a more vibrant and lush aquarium, making it worth the initial cost."
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Cost (USD)",
+          "Quantity",
+          "Total Cost (USD)"
+        ],
+        "rows": [
+          [
+            "Stem Plants",
+            "$0.50",
+            "5",
+            "$2.50"
+          ],
+          [
+            "CO2 Regulator Kit",
+            "$20.00",
+            "1",
+            "$20.00"
+          ],
+          [
+            "Total Cost",
+            "",
+            "",
+            "$22.50"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Maintaining Your Propagated Plants",
+      "paragraphs": [
+        "Once you have propagated your stem plants, maintaining them is crucial for continued growth and health. Ensure your aquarium has adequate lighting, ideally around 2-3 watts per gallon, which translates to approximately 110-165 watts for a 55-gallon tank. This will help your plants photosynthesize effectively.",
+        "Regularly check water parameters, including pH and nutrient levels, to ensure optimal growth. Fertilizing your plants with a balanced liquid fertilizer can also enhance growth and help them thrive in the long run."
+      ],
+      "bullets": [
+        "Aim for 2-3 watts per gallon of light.",
+        "Monitor pH levels between 6.5 and 7.5 for optimal growth.",
+        "Use liquid fertilizers to supplement nutrients."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to propagate stem plants?",
+      "a": "Typically, stem plants can begin to show new growth within 1-2 weeks after propagation, depending on conditions."
+    },
+    {
+      "q": "Can I propagate any stem plant?",
+      "a": "Most stem plants can be propagated, but fast-growing varieties like Hygrophila and Bacopa are recommended for beginners."
+    }
+  ]
+}

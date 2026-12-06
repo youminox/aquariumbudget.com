@@ -1,0 +1,111 @@
+{
+  "id": 257,
+  "type": "informational",
+  "cluster": "fish-invertebrate-stocking",
+  "slug": "angelfish-and-discus-stocking-budget-guide",
+  "title": "Angelfish vs Discus Ownership Cost: Heating, Food & Tank Size",
+  "metaTitle": "Angelfish vs Discus Ownership Cost Breakdown",
+  "metaDescription": "Explore the costs of owning angelfish and discus, including heating, food, and tank size. Get detailed insights for US freshwater hobbyists.",
+  "primaryKeyword": "angelfish discus cost",
+  "searchIntentSummary": "Educational cost and care guide answering angelfish discus cost for US freshwater hobbyists",
+  "excerpt": "Understanding the costs of owning angelfish and discus is crucial for US freshwater hobbyists. This guide breaks down heating, food, and tank requirements.",
+  "readTime": "7 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/angelfish-and-discus-stocking-budget-guide.webp",
+  "imageAlt": "Angelfish and discus in a freshwater aquarium",
+  "amazonProductFocus": "10 gallon quarantine tank sponge filter",
+  "targetTransactionalSlug": "best-quarantine-tank-kit-for-new-fish",
+  "relatedSlugs": [
+    "best-quarantine-tank-kit-for-new-fish",
+    "best-starter-kit-gear-for-betta-fish",
+    "best-equipment-for-neocaridina-shrimp-tanks",
+    "best-filtration-and-food-for-fancy-goldfish"
+  ],
+  "keyTakeaways": [
+    "Expect to spend around $50-$100 on heating and filtration for a 20-gallon tank.",
+    "Monthly food costs can range from $10 to $30 depending on the fish's dietary needs.",
+    "A 10-gallon quarantine tank can cost approximately $100, including a sponge filter."
+  ],
+  "sections": [
+    {
+      "heading": "Initial Setup Costs",
+      "paragraphs": [
+        "When setting up an aquarium for either angelfish or discus, initial costs can vary significantly based on tank size and equipment. A 20-gallon tank is often recommended for these species due to their size and territorial nature. The costs for a basic setup, including the tank, heater, filter, and substrate, can range from $200 to $500. For instance, a quality heater can cost around $30, while a good filter may be priced at $50.",
+        "In addition to the tank and equipment, you should also consider the cost of decorations and plants, which can add another $50 to $100 to your setup. Therefore, budgeting around $300 to $600 for the initial setup is a good rule of thumb."
+      ],
+      "bullets": [
+        "20-gallon tank setup: $200-$500",
+        "Heater: ~$30",
+        "Filter: ~$50",
+        "Decorations and plants: $50-$100"
+      ]
+    },
+    {
+      "heading": "Monthly Maintenance Costs",
+      "paragraphs": [
+        "Once your aquarium is set up, ongoing monthly costs will include food, electricity, and water treatments. For angelfish and discus, high-quality food is essential, and you can expect to spend between $10 and $30 monthly on fish food. This will vary based on the brand and type of food you choose, as both species require a balanced diet rich in protein.",
+        "Electricity costs are another factor to consider. Assuming a 20-gallon tank with a heater rated at 100 watts and a filter using 20 watts, the total wattage would be 120 watts. Running this equipment 24/7 would cost approximately $0.46 per day, or about $14 monthly. Therefore, your total monthly maintenance costs could range from $24 to $44."
+      ],
+      "bullets": [
+        "Monthly food costs: $10-$30",
+        "Electricity costs: ~$14/month",
+        "Total monthly maintenance: $24-$44"
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Wattage",
+          "Daily Cost (USD)",
+          "Monthly Cost (USD)"
+        ],
+        "rows": [
+          [
+            "Heater",
+            "100W",
+            "$0.24",
+            "$7.20"
+          ],
+          [
+            "Filter",
+            "20W",
+            "$0.05",
+            "$1.50"
+          ],
+          [
+            "Total",
+            "120W",
+            "$0.29",
+            "$8.70"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Quarantine Tank Considerations",
+      "paragraphs": [
+        "Setting up a quarantine tank is a wise investment for any aquarist, especially when introducing new angelfish or discus to your main tank. A 10-gallon quarantine tank can cost around $100, including a sponge filter, which is essential for maintaining water quality during the quarantine period. This setup helps prevent the spread of diseases and ensures that new fish adapt well before entering the main aquarium.",
+        "In addition to the initial setup costs, you should budget for medications and treatments, which can add another $10 to $30 per month, depending on the health of the quarantined fish. This brings the total cost of maintaining a quarantine tank to approximately $30 to $60 monthly."
+      ],
+      "bullets": [
+        "10-gallon quarantine tank cost: ~$100",
+        "Monthly maintenance for quarantine: $30-$60",
+        "Essential for disease prevention"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to maintain angelfish and discus?",
+      "a": "Monthly maintenance costs can range from $24 to $44, including food and electricity."
+    },
+    {
+      "q": "What is the initial setup cost for a 20-gallon tank?",
+      "a": "You should budget around $300 to $600 for a complete setup, including tank, heater, filter, and decorations."
+    },
+    {
+      "q": "Is a quarantine tank necessary for new fish?",
+      "a": "Yes, a quarantine tank is essential for preventing disease and ensuring the health of new fish before introducing them to your main aquarium."
+    }
+  ]
+}

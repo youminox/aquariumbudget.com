@@ -1,0 +1,186 @@
+{
+  "id": 396,
+  "type": "informational",
+  "cluster": "cost-saving-troubleshooting",
+  "slug": "cost-comparison-planted-vs-cichlid-vs-shrimp",
+  "title": "Planted Community vs African Cichlid vs Shrimp Tank: Cost Showdown",
+  "metaTitle": "Planted vs Cichlid vs Shrimp Cost: A Comprehensive Guide",
+  "metaDescription": "Discover the cost breakdown of planted tanks, cichlid tanks, and shrimp tanks. Learn which setup fits your budget as a US freshwater hobbyist.",
+  "primaryKeyword": "planted vs cichlid vs shrimp cost",
+  "searchIntentSummary": "Educational cost and care guide answering planted vs cichlid vs shrimp cost for US freshwater hobbyists",
+  "excerpt": "Choosing between a planted community tank, an African cichlid tank, or a shrimp tank? This guide breaks down the costs associated with each setup to help you make an informed decision.",
+  "readTime": "8 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/cost-comparison-planted-vs-cichlid-vs-shrimp.webp",
+  "imageAlt": "Comparison of planted, cichlid, and shrimp tanks",
+  "amazonProductFocus": "Seachem Safe powder water conditioner",
+  "targetTransactionalSlug": "best-bulk-water-treatment-value-packs",
+  "relatedSlugs": [
+    "best-bulk-water-treatment-value-packs",
+    "best-value-aquarium-starter-bundles-under-150",
+    "best-budget-equipment-upgrades-that-pay-back",
+    "best-quiet-low-wattage-gear-for-bedrooms"
+  ],
+  "keyTakeaways": [
+    "Planted tanks can cost around $300 for a 20-gallon setup.",
+    "Cichlid tanks may run up to $500 for a 30-gallon setup with specialized equipment.",
+    "Shrimp tanks are budget-friendly, averaging $200 for a 10-gallon setup."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding the Basics: Tank Types",
+      "paragraphs": [
+        "When considering a freshwater aquarium, the type of tank you choose significantly influences your overall cost. Planted community tanks focus on live plants and a variety of fish, while African cichlid tanks are known for their vibrant colors and territorial nature. Shrimp tanks, on the other hand, are often smaller and emphasize aquatic invertebrates, which can be less demanding in terms of equipment and maintenance.",
+        "Each tank type requires specific equipment, water parameters, and maintenance routines, which can lead to varying costs. Understanding these differences is crucial for budgeting your aquarium setup effectively."
+      ]
+    },
+    {
+      "heading": "Cost Breakdown: Planted Community Tanks",
+      "paragraphs": [
+        "Setting up a planted community tank typically involves purchasing a tank, substrate, lighting, filtration, and plants. For a 20-gallon tank, you can expect the following costs: a tank for about $50, substrate for $30, lighting for $60, a filter for $40, and plants for around $120, totaling approximately $300.",
+        "Additionally, you should consider ongoing costs such as fertilizers, CO2 systems, and electricity. A planted tank may consume around 50 watts of lighting, leading to an estimated monthly electricity cost of about $2.40 based on a usage of 10 hours per day."
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Cost (USD)",
+          "Power (W)"
+        ],
+        "rows": [
+          [
+            "Tank",
+            "50",
+            "0"
+          ],
+          [
+            "Substrate",
+            "30",
+            "0"
+          ],
+          [
+            "Lighting",
+            "60",
+            "50"
+          ],
+          [
+            "Filter",
+            "40",
+            "15"
+          ],
+          [
+            "Plants",
+            "120",
+            "0"
+          ],
+          [
+            "Total",
+            "300",
+            "65"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cost Breakdown: African Cichlid Tanks",
+      "paragraphs": [
+        "African cichlid tanks require more specialized equipment due to the fish's territorial nature and specific water conditions. For a 30-gallon tank, costs can add up quickly: a tank for $70, substrate for $40, lighting for $70, a filter for $50, and rocks or caves for $100, totaling approximately $430.",
+        "Cichlids also require heating to maintain optimal temperatures, which can consume around 100 watts, resulting in a monthly electricity cost of about $4.80. This setup can be more expensive than a planted tank due to the need for additional decor and equipment."
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Cost (USD)",
+          "Power (W)"
+        ],
+        "rows": [
+          [
+            "Tank",
+            "70",
+            "0"
+          ],
+          [
+            "Substrate",
+            "40",
+            "0"
+          ],
+          [
+            "Lighting",
+            "70",
+            "70"
+          ],
+          [
+            "Filter",
+            "50",
+            "20"
+          ],
+          [
+            "Rocks/Caves",
+            "100",
+            "0"
+          ],
+          [
+            "Total",
+            "430",
+            "90"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cost Breakdown: Shrimp Tanks",
+      "paragraphs": [
+        "Shrimp tanks are often the most budget-friendly option for hobbyists. For a 10-gallon setup, you can expect costs to be around $30 for the tank, $20 for substrate, $40 for lighting, and $30 for a filter, totaling approximately $120. Shrimp are generally hardy and require less equipment compared to fish.",
+        "Electricity costs are also lower, with a shrimp tank typically using around 20 watts of lighting, leading to a monthly cost of about $0.96. This makes shrimp tanks an attractive option for those looking to save on both initial and ongoing expenses."
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Cost (USD)",
+          "Power (W)"
+        ],
+        "rows": [
+          [
+            "Tank",
+            "30",
+            "0"
+          ],
+          [
+            "Substrate",
+            "20",
+            "0"
+          ],
+          [
+            "Lighting",
+            "40",
+            "20"
+          ],
+          [
+            "Filter",
+            "30",
+            "10"
+          ],
+          [
+            "Total",
+            "120",
+            "30"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the average initial cost for each tank type?",
+      "a": "Planted tanks average around $300, cichlid tanks about $430, and shrimp tanks approximately $120 for initial setup."
+    },
+    {
+      "q": "How do ongoing costs differ between these tanks?",
+      "a": "Ongoing costs can vary significantly; planted tanks need fertilizers, cichlid tanks require heating, and shrimp tanks generally have lower electricity usage."
+    },
+    {
+      "q": "Which tank type is the easiest to maintain?",
+      "a": "Shrimp tanks are often considered the easiest to maintain due to their smaller size and less demanding equipment compared to planted or cichlid tanks."
+    }
+  ]
+}

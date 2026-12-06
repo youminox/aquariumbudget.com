@@ -1,0 +1,123 @@
+{
+  "id": 280,
+  "type": "informational",
+  "cluster": "fish-invertebrate-stocking",
+  "slug": "complete-stocking-budget-by-tank-gallons",
+  "title": "Realistic Fish Stocking Budgets for 10, 20, 40 & 75 Gallons",
+  "metaTitle": "Fish Stocking Cost by Tank: Budgets for 10 to 75 Gallons",
+  "metaDescription": "Explore realistic fish stocking costs for 10, 20, 40, and 75-gallon tanks. Get insights into budgeting for freshwater fish and essential equipment.",
+  "primaryKeyword": "fish stocking cost by tank",
+  "searchIntentSummary": "Educational cost and care guide answering fish stocking cost by tank for US freshwater hobbyists",
+  "excerpt": "Understanding the cost of stocking your aquarium is crucial for budgeting. Dive into our guide for detailed insights on fish stocking costs by tank size!",
+  "readTime": "7 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/complete-stocking-budget-by-tank-gallons.webp",
+  "imageAlt": "A variety of freshwater fish swimming in a well-stocked aquarium.",
+  "amazonProductFocus": "pleco breeding cave driftwood",
+  "targetTransactionalSlug": "best-pleco-caves-and-wood-grazing-gear",
+  "relatedSlugs": [
+    "best-pleco-caves-and-wood-grazing-gear",
+    "best-starter-kit-gear-for-betta-fish",
+    "best-equipment-for-neocaridina-shrimp-tanks",
+    "best-filtration-and-food-for-fancy-goldfish"
+  ],
+  "keyTakeaways": [
+    "10-gallon tank: Average fish stocking cost is $50-$100.",
+    "20-gallon tank: Expect to budget around $100-$200 for fish and equipment.",
+    "75-gallon tank: Total costs can reach $500-$1,000 depending on species."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding Fish Stocking Costs",
+      "paragraphs": [
+        "Stocking your aquarium with fish involves several costs that can vary significantly based on tank size, the species of fish, and the necessary equipment. For freshwater hobbyists, understanding these costs is essential for creating a thriving aquatic environment. Costs include not only the price of the fish but also the equipment needed to maintain a healthy habitat, such as filtration systems, heaters, and decorations.",
+        "When budgeting for fish stocking, consider the initial setup costs and ongoing expenses such as food, water conditioners, and electricity. For example, a 10-gallon tank may require less investment compared to a 75-gallon tank, but the long-term maintenance costs should also be factored in."
+      ],
+      "bullets": [
+        "Initial costs include fish, equipment, and setup.",
+        "Ongoing costs involve food, maintenance, and utilities.",
+        "Larger tanks generally require higher initial and ongoing investments."
+      ]
+    },
+    {
+      "heading": "Cost Breakdown by Tank Size",
+      "paragraphs": [
+        "Let's break down the costs associated with different tank sizes, starting with the 10-gallon tank. The average cost for stocking a 10-gallon tank ranges from $50 to $100, depending on the species chosen. This includes 5-10 small fish, basic filtration, and a heater. For a 20-gallon tank, the costs increase to about $100 to $200, allowing for a greater variety of fish and more sophisticated equipment.",
+        "As we move to larger tanks, the costs escalate. A 40-gallon tank can cost between $200 and $400 for stocking, while a 75-gallon tank can reach $500 to $1,000 or more. This includes not just the fish, but also the necessary equipment like lighting, filtration systems, and additional decorations such as driftwood and caves."
+      ],
+      "table": {
+        "headers": [
+          "Tank Size (Gallons)",
+          "Fish Cost (USD)",
+          "Equipment Cost (USD)",
+          "Total Cost (USD)"
+        ],
+        "rows": [
+          [
+            "10",
+            "$50-$100",
+            "$30-$50",
+            "$80-$150"
+          ],
+          [
+            "20",
+            "$100-$200",
+            "$50-$100",
+            "$150-$300"
+          ],
+          [
+            "40",
+            "$200-$400",
+            "$100-$200",
+            "$300-$600"
+          ],
+          [
+            "75",
+            "$500-$1,000",
+            "$200-$500",
+            "$700-$1,500"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Considerations for Specific Fish Species",
+      "paragraphs": [
+        "When selecting fish for your aquarium, consider the species' compatibility, size, and care requirements. For example, a small community tank in a 10-gallon setup may include species like guppies or neon tetras, which are relatively inexpensive and easy to care for. In contrast, larger species such as cichlids or larger catfish for a 75-gallon tank can significantly increase your costs due to their higher price and specific habitat needs.",
+        "Additionally, consider the inclusion of essential equipment like pleco breeding caves and driftwood, which not only provide hiding spots for fish but also contribute to the overall health of the aquarium. These items can range from $10 to $50 each, depending on the material and size."
+      ],
+      "bullets": [
+        "Choose species based on tank size and compatibility.",
+        "Larger fish often require more space and resources.",
+        "Incorporate caves and driftwood for habitat enrichment."
+      ]
+    },
+    {
+      "heading": "Ongoing Costs and Maintenance",
+      "paragraphs": [
+        "Once your tank is set up and stocked, it's important to consider the ongoing costs associated with maintaining a healthy aquarium. This includes regular purchases of fish food, water conditioners, and electricity for heating and filtration. On average, you might spend about $10 to $20 per month on food and maintenance supplies for a 10-gallon tank, while a 75-gallon tank could run $30 to $50 monthly.",
+        "Electricity costs can also add up, especially for larger tanks. Assuming an average heater uses 200 watts and runs for 10 hours a day, the monthly cost can be calculated as follows: 200 watts x 10 hours/day x 30 days x $0.16/kWh = approximately $9.60 per month. This is a crucial factor to include in your overall budget."
+      ],
+      "bullets": [
+        "Monthly food and maintenance costs vary by tank size.",
+        "Electricity costs should be factored into the budget.",
+        "Regular maintenance is essential for fish health."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the average cost to stock a 20-gallon tank?",
+      "a": "The average cost to stock a 20-gallon tank is around $100 to $200, including fish and basic equipment."
+    },
+    {
+      "q": "How much do ongoing costs for a 75-gallon tank typically run?",
+      "a": "Ongoing costs for a 75-gallon tank can range from $30 to $50 per month for food and maintenance supplies."
+    },
+    {
+      "q": "What types of fish are best for a beginner's 10-gallon tank?",
+      "a": "For a beginner's 10-gallon tank, small fish like guppies, neon tetras, or bettas are great choices due to their low maintenance needs."
+    }
+  ]
+}

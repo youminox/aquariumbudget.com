@@ -1,0 +1,101 @@
+{
+  "id": 299,
+  "type": "informational",
+  "cluster": "fish-food-medications-care",
+  "slug": "why-melafix-and-pimafix-rarely-fix-bacterial-rot",
+  "title": "Botanical Oils vs Targeted Antibiotics: Avoiding Wasted Meds",
+  "metaTitle": "Melafix vs Real Antibiotics: Cost & Care Guide",
+  "metaDescription": "Explore the differences between Melafix and real antibiotics for your freshwater fish. Learn about costs, effectiveness, and care tips for US hobbyists.",
+  "primaryKeyword": "melafix vs real antibiotics",
+  "searchIntentSummary": "Educational cost and care guide answering melafix vs real antibiotics for US freshwater hobbyists",
+  "excerpt": "Navigating the world of fish medications can be challenging. This guide breaks down the costs and effectiveness of Melafix compared to real antibiotics for your aquarium.",
+  "readTime": "7 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/why-melafix-and-pimafix-rarely-fix-bacterial-rot.webp",
+  "imageAlt": "Aquarium with fish and medications including Melafix",
+  "amazonProductFocus": "New Life Spectrum tropical fish food",
+  "targetTransactionalSlug": "hikari-vs-new-life-spectrum-fish-food",
+  "relatedSlugs": [
+    "hikari-vs-new-life-spectrum-fish-food",
+    "best-tropical-fish-pellets-and-flakes",
+    "best-sinking-wafers-for-bottom-dwellers",
+    "best-betta-fish-pellets-high-protein"
+  ],
+  "keyTakeaways": [
+    "Melafix costs around $8 for 16 oz, treating mild infections.",
+    "Real antibiotics like Kanamycin can cost $15-$25 for effective treatment.",
+    "Understanding the right treatment can save you money and protect your fish."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding Melafix",
+      "paragraphs": [
+        "Melafix is a botanical remedy derived from the tea tree plant, primarily used for treating minor wounds and infections in freshwater fish. It promotes healing and is often favored for its natural ingredients, making it a popular choice among hobbyists looking for a gentle treatment option.",
+        "The cost of Melafix is approximately $8 for a 16 oz bottle, which can treat up to 240 gallons of water. However, it is important to note that Melafix is not a substitute for real antibiotics when dealing with serious bacterial infections. Its effectiveness is limited to mild cases, and it may take longer to see results."
+      ],
+      "bullets": [
+        "Natural ingredient from tea tree oil.",
+        "Cost-effective for minor injuries.",
+        "Limited effectiveness on serious infections."
+      ]
+    },
+    {
+      "heading": "Real Antibiotics: A Deeper Dive",
+      "paragraphs": [
+        "Real antibiotics, such as Kanamycin or Tetracycline, are specifically designed to target bacterial infections more effectively than botanical treatments. These medications can be crucial for treating severe infections that could otherwise lead to significant health issues for your fish.",
+        "Prices for real antibiotics can range from $15 to $25 for a standard treatment course, depending on the specific antibiotic and its form. While they may be more expensive upfront, they can save you money in the long run by effectively treating serious infections and preventing fish loss."
+      ],
+      "table": {
+        "headers": [
+          "Medication Type",
+          "Cost (USD)",
+          "Effectiveness",
+          "Treatment Duration"
+        ],
+        "rows": [
+          [
+            "Melafix",
+            "$8 (16 oz)",
+            "Mild infections",
+            "Up to 7 days"
+          ],
+          [
+            "Kanamycin",
+            "$20 (10 g)",
+            "Severe infections",
+            "5-10 days"
+          ],
+          [
+            "Tetracycline",
+            "$15 (10 g)",
+            "Bacterial infections",
+            "5-10 days"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Choosing the Right Treatment",
+      "paragraphs": [
+        "When deciding between Melafix and real antibiotics, consider the severity of your fish's condition. For minor injuries or stress-related issues, Melafix may suffice. However, if you notice symptoms such as lethargy, swelling, or unusual spots, it’s crucial to opt for a targeted antibiotic.",
+        "Additionally, always consult with a veterinarian or an experienced aquarist before administering any medication. Proper diagnosis is key to ensuring the health of your aquarium and preventing wasted treatments."
+      ],
+      "bullets": [
+        "Assess the severity of your fish's condition.",
+        "Consult with professionals for accurate diagnosis.",
+        "Avoid unnecessary treatments to save costs."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use Melafix and antibiotics together?",
+      "a": "It's generally not recommended to mix treatments without professional guidance, as this can lead to ineffective results or harm to your fish."
+    },
+    {
+      "q": "How do I know when to use antibiotics instead of Melafix?",
+      "a": "If your fish exhibit severe symptoms like swelling, lesions, or rapid gill movement, it's time to consider antibiotics for effective treatment."
+    }
+  ]
+}

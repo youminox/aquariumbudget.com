@@ -1,0 +1,112 @@
+{
+  "id": 19,
+  "type": "informational",
+  "cluster": "tank-sizes-setup-budgets",
+  "slug": "75-gallon-aquarium-setup-and-utility-cost",
+  "title": "75-Gallon Freshwater Aquarium Cost: Equipment & Power Math",
+  "metaTitle": "75 Gallon Aquarium Cost: Equipment & Power Math",
+  "metaDescription": "Explore the costs associated with setting up a 75 gallon aquarium, including equipment, maintenance, and energy expenses for US freshwater hobbyists.",
+  "primaryKeyword": "75 gallon aquarium cost",
+  "searchIntentSummary": "Educational cost and care guide answering 75 gallon aquarium cost for US freshwater hobbyists",
+  "excerpt": "Setting up a 75-gallon aquarium can be a rewarding endeavor. This guide breaks down the costs associated with equipment, maintenance, and energy use.",
+  "readTime": "6 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/75-gallon-aquarium-setup-and-utility-cost.webp",
+  "imageAlt": "A beautifully decorated 75-gallon freshwater aquarium",
+  "amazonProductFocus": "all in one desktop freshwater tank",
+  "targetTransactionalSlug": "best-all-in-one-freshwater-desktop-tanks",
+  "relatedSlugs": [
+    "best-all-in-one-freshwater-desktop-tanks",
+    "best-5-gallon-freshwater-aquarium-kits",
+    "best-10-gallon-freshwater-starter-kits",
+    "best-20-gallon-long-aquarium-kits"
+  ],
+  "keyTakeaways": [
+    "Initial setup costs average around $1,000 for a 75-gallon aquarium.",
+    "Monthly energy costs can reach approximately $30 based on average usage.",
+    "Regular maintenance costs, including water treatments, can add another $15 monthly."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding the Initial Setup Costs",
+      "paragraphs": [
+        "When setting up a 75-gallon aquarium, the initial costs can vary significantly based on the equipment you choose. On average, the cost for the tank itself ranges from $300 to $500. Additional equipment such as filters, heaters, lighting, and substrate can add another $500 to $700. Therefore, the total initial setup cost typically falls between $800 and $1,200.",
+        "For example, a quality filtration system can cost around $150, while an adequate heater may run you about $50. Lighting options can vary widely, but expect to spend at least $100 for a decent LED setup. Don't forget to factor in the cost of decorations and plants, which can add another $100 to $200 to your budget."
+      ],
+      "bullets": [
+        "75-gallon tank: $300 - $500",
+        "Filtration system: ~$150",
+        "Heater: ~$50",
+        "Lighting: ~$100"
+      ]
+    },
+    {
+      "heading": "Monthly Maintenance and Operating Costs",
+      "paragraphs": [
+        "Once your 75-gallon aquarium is set up, it's essential to consider the ongoing costs associated with its maintenance. Monthly expenses can include water treatments, food for fish, and other supplies. On average, you might expect to spend around $15 to $30 monthly on these items, depending on the type and number of fish you have.",
+        "Additionally, energy costs should be factored into your monthly budget. A 75-gallon aquarium typically uses about 200 watts for lighting and filtration combined. At an average electricity rate of $0.16 per kWh, this can lead to monthly energy costs of approximately $30, assuming the equipment runs continuously."
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Cost",
+          "Monthly Usage (kWh)",
+          "Monthly Cost ($)"
+        ],
+        "rows": [
+          [
+            "Lighting",
+            "$100",
+            "60",
+            "$9.60"
+          ],
+          [
+            "Filtration",
+            "$150",
+            "80",
+            "$12.80"
+          ],
+          [
+            "Heating",
+            "$50",
+            "30",
+            "$4.80"
+          ],
+          [
+            "Total",
+            "-",
+            "170",
+            "$27.20"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Long-Term Care and Additional Costs",
+      "paragraphs": [
+        "In addition to initial setup and monthly operating costs, long-term care for a 75-gallon aquarium may involve unexpected expenses. This can include replacing equipment, purchasing new fish, or dealing with diseases that may arise. Setting aside a budget for these potential costs is wise. A good rule of thumb is to allocate an additional $100 to $200 annually for unexpected expenses.",
+        "Moreover, regular water changes and maintenance will require you to purchase water conditioners and test kits, which can add to your yearly budget. Keeping your aquarium healthy and thriving is crucial, and investing in quality supplies will pay off in the long run."
+      ],
+      "bullets": [
+        "Annual unexpected expenses: $100 - $200",
+        "Water conditioners and test kits: ~$50 annually",
+        "Regular maintenance: $15 monthly"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the average cost of a 75-gallon aquarium?",
+      "a": "The average cost for a 75-gallon aquarium setup ranges from $800 to $1,200, depending on the equipment and decorations chosen."
+    },
+    {
+      "q": "How much does it cost to maintain a 75-gallon aquarium monthly?",
+      "a": "Monthly maintenance costs typically range from $30 to $45, including supplies and energy costs."
+    },
+    {
+      "q": "Are there any hidden costs when setting up a 75-gallon aquarium?",
+      "a": "Yes, additional costs can arise from equipment replacements, unexpected fish health issues, and water treatment supplies."
+    }
+  ]
+}

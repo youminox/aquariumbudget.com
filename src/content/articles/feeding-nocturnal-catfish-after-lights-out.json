@@ -1,0 +1,117 @@
+{
+  "id": 312,
+  "type": "informational",
+  "cluster": "fish-food-medications-care",
+  "slug": "feeding-nocturnal-catfish-after-lights-out",
+  "title": "Target-Feeding Bottom Dwellers at Dusk So Food Isn't Stolen",
+  "metaTitle": "Feeding Nocturnal Catfish: A Complete Guide",
+  "metaDescription": "Learn how to effectively feed nocturnal catfish with our cost and care guide. Discover feeding tips, food options, and budget considerations for US hobbyists.",
+  "primaryKeyword": "feeding nocturnal catfish",
+  "searchIntentSummary": "Educational cost and care guide answering feeding nocturnal catfish for US freshwater hobbyists",
+  "excerpt": "Feeding nocturnal catfish can be a challenge, but with the right techniques and food, you can ensure your bottom dwellers thrive. This guide covers everything you need to know.",
+  "readTime": "6 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/feeding-nocturnal-catfish-after-lights-out.webp",
+  "imageAlt": "A nocturnal catfish feeding at dusk in a freshwater aquarium",
+  "amazonProductFocus": "Hikari Algae Wafers Sinking Wafers",
+  "targetTransactionalSlug": "best-sinking-wafers-for-bottom-dwellers",
+  "relatedSlugs": [
+    "best-sinking-wafers-for-bottom-dwellers",
+    "best-tropical-fish-pellets-and-flakes",
+    "best-betta-fish-pellets-high-protein",
+    "best-automatic-fish-feeders-for-vacations"
+  ],
+  "keyTakeaways": [
+    "Nocturnal catfish prefer sinking foods like Hikari Algae Wafers.",
+    "Feed them at dusk to prevent food theft by diurnal fish.",
+    "Budget around $0.10 per day for feeding a small group of catfish."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding Nocturnal Catfish Diet",
+      "paragraphs": [
+        "Nocturnal catfish are primarily bottom feeders, meaning they thrive on foods that sink to the substrate. Their diet should consist of high-quality sinking pellets or wafers that are rich in protein and fiber. Hikari Algae Wafers are a popular choice among hobbyists, as they are designed to meet the nutritional needs of these fish while also being palatable.",
+        "In addition to prepared foods, nocturnal catfish can benefit from occasional treats such as blanched vegetables or frozen foods like bloodworms. These additions can enhance their diet and promote overall health. However, it's essential to ensure that the majority of their diet consists of high-quality commercial foods to meet their dietary requirements."
+      ],
+      "bullets": [
+        "Nocturnal catfish thrive on sinking foods.",
+        "Hikari Algae Wafers are a popular choice.",
+        "Supplement with blanched veggies and frozen foods."
+      ]
+    },
+    {
+      "heading": "Feeding Schedule and Techniques",
+      "paragraphs": [
+        "The best time to feed nocturnal catfish is at dusk, just as the lights in the aquarium are dimmed. This timing mimics their natural feeding behavior and ensures that the food is available when they are most active. It's important to avoid feeding during the day, as diurnal fish may steal the food intended for your catfish.",
+        "To effectively target-feed your nocturnal catfish, consider using a feeding stick or dropping the food in a specific area of the tank where your catfish are known to congregate. This method helps to prevent competition from other fish and ensures that your nocturnal friends get their fair share."
+      ],
+      "bullets": [
+        "Feed at dusk when catfish are active.",
+        "Use a feeding stick for targeted feeding.",
+        "Avoid daytime feeding to prevent food theft."
+      ]
+    },
+    {
+      "heading": "Cost Breakdown for Feeding Nocturnal Catfish",
+      "paragraphs": [
+        "When budgeting for feeding nocturnal catfish, consider the cost of high-quality sinking wafers like Hikari Algae Wafers. A 10-ounce package typically costs around $10 and can feed a small group of catfish (4-6 fish) for about a month. Assuming you feed your catfish daily, this breaks down to approximately $0.33 per day for the entire group.",
+        "If you also incorporate occasional treats, such as blanched vegetables or frozen foods, budget an additional $0.10 per day. This brings your total feeding cost to about $0.43 per day, or roughly $13 per month for a small group of nocturnal catfish."
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Cost (USD)",
+          "Duration (Days)",
+          "Cost per Day (USD)"
+        ],
+        "rows": [
+          [
+            "Hikari Algae Wafers (10 oz)",
+            "10.00",
+            "30",
+            "0.33"
+          ],
+          [
+            "Vegetable/Frozen Treats",
+            "3.00",
+            "30",
+            "0.10"
+          ],
+          [
+            "Total Monthly Cost",
+            "13.00",
+            "30",
+            "0.43"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Conclusion: Ensuring Healthy Feeding Practices",
+      "paragraphs": [
+        "Feeding nocturnal catfish requires a bit of planning, but with the right approach, you can ensure they receive the nutrition they need. By choosing high-quality sinking foods and establishing a consistent feeding schedule, you can help your catfish thrive in your aquarium.",
+        "Remember to monitor their health and adjust their diet as necessary. With proper care and attention, your nocturnal catfish will flourish and add beauty to your freshwater aquarium."
+      ],
+      "bullets": [
+        "Choose high-quality sinking foods.",
+        "Establish a consistent feeding schedule.",
+        "Monitor health and adjust diet as needed."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How often should I feed my nocturnal catfish?",
+      "a": "Feed your nocturnal catfish once daily at dusk to align with their natural feeding behavior."
+    },
+    {
+      "q": "Can I feed my nocturnal catfish any other foods?",
+      "a": "Yes, you can supplement their diet with blanched vegetables and frozen foods like bloodworms, but ensure that the majority of their diet is high-quality sinking pellets."
+    },
+    {
+      "q": "What is the best food for nocturnal catfish?",
+      "a": "Hikari Algae Wafers are highly recommended due to their nutritional content and palatability for nocturnal catfish."
+    }
+  ]
+}

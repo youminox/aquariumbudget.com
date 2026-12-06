@@ -1,0 +1,93 @@
+{
+  "id": 117,
+  "type": "informational",
+  "cluster": "heaters-electricity-costs",
+  "slug": "discus-tank-84f-heating-electricity-cost",
+  "title": "Keeping a 75-Gallon Discus Tank at 84°F: Monthly Power Math",
+  "metaTitle": "Discus Tank Electricity Cost: 75-Gallon Setup",
+  "metaDescription": "Explore the monthly electricity cost of maintaining a 75-gallon discus tank at 84°F, including heater wattage and energy calculations.",
+  "primaryKeyword": "discus tank electricity cost",
+  "searchIntentSummary": "Educational cost and care guide answering discus tank electricity cost for US freshwater hobbyists",
+  "excerpt": "Understanding the electricity cost of your discus tank is crucial for budgeting. Dive into the specifics of running a 75-gallon tank at 84°F and how to calculate your monthly expenses.",
+  "readTime": "6 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/discus-tank-84f-heating-electricity-cost.webp",
+  "imageAlt": "Diagram showing a 75-gallon discus tank setup with heater and thermometer.",
+  "amazonProductFocus": "digital probe aquarium thermometer",
+  "targetTransactionalSlug": "best-digital-aquarium-thermometers",
+  "relatedSlugs": [
+    "best-digital-aquarium-thermometers",
+    "best-50w-and-100w-heaters-for-small-tanks",
+    "best-200w-and-300w-heaters-for-large-tanks",
+    "best-titanium-aquarium-heaters-reviewed"
+  ],
+  "keyTakeaways": [
+    "A 75-gallon discus tank at 84°F typically requires a 300W heater.",
+    "Monthly electricity cost can reach approximately $23.04.",
+    "Using a digital probe thermometer helps maintain optimal temperatures efficiently."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding Your Heater's Role",
+      "paragraphs": [
+        "In a 75-gallon discus tank, maintaining a stable temperature of 84°F is essential for the health and wellbeing of your fish. This temperature requires a reliable heater capable of handling the tank's volume. Typically, a 300W heater is recommended for tanks of this size, as it can efficiently raise and maintain the desired temperature even in cooler environments.",
+        "Electricity consumption is a crucial factor to consider when setting up your discus tank. The heater will cycle on and off to maintain the temperature, but understanding how often it runs can help you estimate your monthly electricity costs."
+      ]
+    },
+    {
+      "heading": "Calculating Monthly Electricity Costs",
+      "paragraphs": [
+        "To estimate the monthly electricity cost of running a 300W heater, we first need to determine how many hours it operates. For a well-insulated tank, a heater might run about 50% of the time. Therefore, in a month (30 days), the heater would run approximately 360 hours.",
+        "Using the formula for electricity cost: (Wattage × Hours Used) ÷ 1000 × Cost per kWh, we can calculate the monthly cost. Plugging in the numbers: (300W × 360 hours) ÷ 1000 × $0.16 = $23.04."
+      ],
+      "table": {
+        "headers": [
+          "Wattage",
+          "Hours/Month",
+          "Cost ($)"
+        ],
+        "rows": [
+          [
+            "300W",
+            "360",
+            "$23.04"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Other Equipment and Their Impact",
+      "paragraphs": [
+        "While the heater is a significant contributor to your discus tank's electricity cost, other equipment also plays a role. Filtration systems, lighting, and air pumps can add to your monthly expenses. For example, a standard aquarium filter might use around 50W and run continuously, adding approximately $23.04 to your monthly bill.",
+        "It's essential to consider these additional components when budgeting for your discus tank. Using energy-efficient equipment can help reduce overall costs."
+      ],
+      "bullets": [
+        "Filtration system: ~50W, $23.04/month.",
+        "Lighting: 10-20W, depending on type.",
+        "Air pump: ~5-10W, minimal impact."
+      ]
+    },
+    {
+      "heading": "Monitoring Temperature Efficiently",
+      "paragraphs": [
+        "To maintain a consistent temperature and reduce energy costs, consider investing in a digital probe aquarium thermometer. These devices provide accurate readings and can alert you to any fluctuations, allowing you to adjust your heater settings accordingly.",
+        "By keeping your discus tank at a stable temperature, you not only ensure the health of your fish but also optimize your heater's efficiency, potentially lowering your electricity costs."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How can I reduce the electricity cost of my discus tank?",
+      "a": "Using energy-efficient heaters, optimizing insulation, and monitoring temperature accurately can help reduce electricity costs."
+    },
+    {
+      "q": "What is the best heater size for a 75-gallon discus tank?",
+      "a": "A 300W heater is typically recommended for a 75-gallon discus tank to maintain the ideal temperature of 84°F."
+    },
+    {
+      "q": "How often should I check my discus tank's temperature?",
+      "a": "It's advisable to check your discus tank's temperature daily, especially if using a less reliable heater. A digital probe thermometer can provide consistent readings."
+    }
+  ]
+}

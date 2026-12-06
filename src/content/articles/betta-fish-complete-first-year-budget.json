@@ -1,0 +1,138 @@
+{
+  "id": 251,
+  "type": "informational",
+  "cluster": "fish-invertebrate-stocking",
+  "slug": "betta-fish-complete-first-year-budget",
+  "title": "True Cost of a Betta Fish: Setup, Food & Year-1 Expenses",
+  "metaTitle": "True Cost of a Betta Fish: Setup, Food & Year-1 Expenses",
+  "metaDescription": "Discover the true cost of owning a betta fish in the first year. From setup to food, learn how to budget effectively for your new aquatic friend.",
+  "primaryKeyword": "betta fish cost first year",
+  "searchIntentSummary": "Educational cost and care guide answering betta fish cost first year for US freshwater hobbyists",
+  "excerpt": "Thinking about getting a betta fish? This guide breaks down the costs for the first year, ensuring you're well-prepared for your new aquatic companion.",
+  "readTime": "7 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/betta-fish-complete-first-year-budget.webp",
+  "imageAlt": "A vibrant betta fish swimming in a well-equipped aquarium.",
+  "amazonProductFocus": "5 gallon betta aquarium kit",
+  "targetTransactionalSlug": "best-starter-kit-gear-for-betta-fish",
+  "relatedSlugs": [
+    "best-starter-kit-gear-for-betta-fish",
+    "best-equipment-for-neocaridina-shrimp-tanks",
+    "best-filtration-and-food-for-fancy-goldfish",
+    "best-gear-for-african-cichlid-rock-tanks"
+  ],
+  "keyTakeaways": [
+    "Initial setup costs for a 5-gallon aquarium can reach $150-$200.",
+    "Monthly food and maintenance expenses average around $10-$15.",
+    "Total first-year costs can range from $250 to $350."
+  ],
+  "sections": [
+    {
+      "heading": "Initial Setup Costs",
+      "paragraphs": [
+        "Setting up a suitable environment for your betta fish is crucial. A 5-gallon aquarium kit typically includes the tank, filter, and lighting, costing between $150 to $200. This size is ideal for a betta, providing enough space for swimming and hiding spots, which are essential for their well-being.",
+        "In addition to the tank, you'll need substrate, decorations, and plants. Budget around $30 to $50 for gravel, live or artificial plants, and decor. These items not only enhance the aesthetic of your aquarium but also provide essential hiding spots for your betta."
+      ],
+      "bullets": [
+        "5-gallon aquarium kit: $150-$200",
+        "Substrate and decorations: $30-$50",
+        "Water conditioner and test kits: $20"
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Cost (USD)"
+        ],
+        "rows": [
+          [
+            "5-gallon aquarium kit",
+            "$150-$200"
+          ],
+          [
+            "Substrate and decorations",
+            "$30-$50"
+          ],
+          [
+            "Water conditioner and test kits",
+            "$20"
+          ],
+          [
+            "Total Initial Setup",
+            "$200-$270"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Monthly Care and Maintenance Costs",
+      "paragraphs": [
+        "Once your aquarium is set up, you'll need to consider ongoing costs. Betta fish require a balanced diet, and quality betta food typically costs about $5 for a 2-ounce container, which can last up to 2 months. This brings your monthly food cost to around $2.50.",
+        "In addition to food, regular maintenance is essential. This includes water changes, filter replacements, and water conditioner. Expect to spend about $5 to $10 monthly on these maintenance items, depending on your tank's needs."
+      ],
+      "bullets": [
+        "Betta food: $5 (2-month supply)",
+        "Monthly food cost: $2.50",
+        "Maintenance supplies: $5-$10/month"
+      ]
+    },
+    {
+      "heading": "Total Yearly Expenses Breakdown",
+      "paragraphs": [
+        "Now that we have the initial setup and monthly costs, let's calculate the total expenses for the first year. The initial setup will be around $200 to $270, and with monthly costs averaging $10 to $15, your yearly maintenance would be approximately $120 to $180.",
+        "Adding these figures together gives you a total first-year cost of between $320 to $450. This range accounts for variations in food choices and maintenance frequency, ensuring you're prepared for any unexpected expenses."
+      ],
+      "bullets": [
+        "Initial setup: $200-$270",
+        "Yearly food and maintenance: $120-$180",
+        "Total first-year cost: $320-$450"
+      ],
+      "table": {
+        "headers": [
+          "Expense Type",
+          "Cost (USD)"
+        ],
+        "rows": [
+          [
+            "Initial Setup",
+            "$200-$270"
+          ],
+          [
+            "Yearly Food & Maintenance",
+            "$120-$180"
+          ],
+          [
+            "Total First-Year Cost",
+            "$320-$450"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Final Considerations",
+      "paragraphs": [
+        "Before bringing a betta fish home, it's important to consider the long-term commitment. While the first-year costs can seem daunting, remember that a well-cared-for betta can live 3 to 5 years or longer. Ensuring you have a budget in place will help you provide the best care possible.",
+        "Additionally, consider potential costs for any emergencies or health issues that may arise. Setting aside a small emergency fund can help you manage unexpected veterinary expenses, which can vary widely."
+      ],
+      "bullets": [
+        "Betta fish lifespan: 3-5 years",
+        "Consider emergency funds for health issues",
+        "Budgeting ensures long-term care"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the average cost of a betta fish?",
+      "a": "The average cost of a betta fish ranges from $5 to $30, depending on the breed and where you purchase it."
+    },
+    {
+      "q": "How often should I feed my betta fish?",
+      "a": "Feed your betta fish 1-2 times a day, offering only as much food as they can consume in 2-3 minutes to avoid overfeeding."
+    },
+    {
+      "q": "Do I need a heater for my betta fish tank?",
+      "a": "Yes, bettas thrive in water temperatures between 76°F and 82°F, so a heater is recommended for maintaining a stable environment."
+    }
+  ]
+}

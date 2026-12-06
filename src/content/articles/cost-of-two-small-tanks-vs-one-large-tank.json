@@ -1,0 +1,142 @@
+{
+  "id": 31,
+  "type": "informational",
+  "cluster": "tank-sizes-setup-budgets",
+  "slug": "cost-of-two-small-tanks-vs-one-large-tank",
+  "title": "Two 10-Gallon Tanks vs One 20-Gallon: Electricity & Gear Cost",
+  "metaTitle": "Two Small Tanks vs One Large: Cost & Care Guide",
+  "metaDescription": "Explore the cost and care differences between two 10-gallon tanks and one 20-gallon tank for US freshwater hobbyists.",
+  "primaryKeyword": "two small tanks vs one large",
+  "searchIntentSummary": "Educational cost and care guide answering two small tanks vs one large for US freshwater hobbyists",
+  "excerpt": "Deciding between two small tanks or one large tank? This guide breaks down the costs and care involved to help you make an informed choice.",
+  "readTime": "8 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/cost-of-two-small-tanks-vs-one-large-tank.webp",
+  "imageAlt": "Comparison of two 10-gallon tanks and one 20-gallon tank",
+  "amazonProductFocus": "5 gallon glass aquarium kit",
+  "targetTransactionalSlug": "best-5-gallon-freshwater-aquarium-kits",
+  "relatedSlugs": [
+    "best-5-gallon-freshwater-aquarium-kits",
+    "best-10-gallon-freshwater-starter-kits",
+    "best-20-gallon-long-aquarium-kits",
+    "best-29-gallon-freshwater-aquarium-kits"
+  ],
+  "keyTakeaways": [
+    "Two 10-gallon tanks can cost around $200 for equipment and setup.",
+    "One 20-gallon tank may only require about $150 in initial costs.",
+    "Electricity usage for two tanks can reach $15/month compared to $10/month for one tank."
+  ],
+  "sections": [
+    {
+      "heading": "Initial Setup Costs",
+      "paragraphs": [
+        "When considering the initial setup costs for two 10-gallon tanks versus one 20-gallon tank, you will find significant differences. For two 10-gallon tanks, you will need to purchase two filters, two heaters, and additional equipment like substrate and decorations for each tank. This can quickly add up to around $200, depending on the quality of the equipment you choose.",
+        "In contrast, a single 20-gallon tank will require one filter and one heater, which can reduce your total initial investment to about $150. This not only saves you money but also simplifies the setup process, making it easier for beginners."
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Two 10-Gallon Tanks ($)",
+          "One 20-Gallon Tank ($)"
+        ],
+        "rows": [
+          [
+            "Aquarium",
+            "80",
+            "50"
+          ],
+          [
+            "Filter",
+            "40",
+            "30"
+          ],
+          [
+            "Heater",
+            "40",
+            "30"
+          ],
+          [
+            "Substrate & Decor",
+            "40",
+            "20"
+          ],
+          [
+            "Total",
+            "200",
+            "150"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ongoing Maintenance Costs",
+      "paragraphs": [
+        "Ongoing maintenance costs are another critical factor to consider. Two 10-gallon tanks will typically require more frequent water changes and additional supplies like dechlorinator and water conditioner for each tank. Assuming you do a 20% water change weekly, the cost of water and treatment could average around $10/month for both tanks combined.",
+        "On the other hand, a single 20-gallon tank, with the same water change frequency, may only cost about $5/month. This significant difference in maintenance costs can add up over time, making the larger tank a more economical choice in the long run."
+      ],
+      "bullets": [
+        "Two 10-gallon tanks: ~$10/month for maintenance.",
+        "One 20-gallon tank: ~$5/month for maintenance.",
+        "More frequent water changes for smaller tanks."
+      ]
+    },
+    {
+      "heading": "Electricity Costs",
+      "paragraphs": [
+        "Electricity usage is another important consideration when comparing two small tanks versus one large tank. For two 10-gallon tanks, each equipped with a filter and heater, the estimated monthly electricity cost can reach approximately $15. This is based on an average heater wattage of 100W and filter wattage of 10W per tank, running 24/7.",
+        "Conversely, a single 20-gallon tank with a similar setup may only cost around $10 per month. This difference in electricity costs can be attributed to the reduced number of devices running simultaneously, making a larger tank more energy-efficient."
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Two 10-Gallon Tanks ($/month)",
+          "One 20-Gallon Tank ($/month)"
+        ],
+        "rows": [
+          [
+            "Heater (100W)",
+            "7.20",
+            "7.20"
+          ],
+          [
+            "Filter (10W)",
+            "1.44",
+            "0.72"
+          ],
+          [
+            "Total",
+            "15.00",
+            "10.00"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Care and Maintenance Considerations",
+      "paragraphs": [
+        "Caring for two small tanks can be more time-consuming than maintaining one large tank. With two separate systems, you'll have to monitor water parameters, perform maintenance, and make adjustments for each tank individually. This can be overwhelming for new hobbyists and may lead to inconsistencies in care.",
+        "In contrast, one large tank simplifies the process. You only need to monitor and maintain one ecosystem, which can lead to a more stable environment for your fish. Additionally, larger tanks tend to have better water stability, reducing the risk of rapid fluctuations that can stress aquatic life."
+      ],
+      "bullets": [
+        "Two tanks require double the monitoring and maintenance.",
+        "One large tank offers better water stability.",
+        "Easier for beginners to manage a single system."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which option is better for beginners?",
+      "a": "One large tank is generally better for beginners due to easier maintenance and stability."
+    },
+    {
+      "q": "How much space do I need for two 10-gallon tanks?",
+      "a": "You'll need at least 24 inches of space to accommodate two 10-gallon tanks side by side."
+    },
+    {
+      "q": "Can I keep the same fish in both setups?",
+      "a": "Yes, but ensure the total stocking levels are appropriate for the tank sizes."
+    }
+  ]
+}

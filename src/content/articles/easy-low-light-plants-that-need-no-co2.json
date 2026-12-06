@@ -1,0 +1,106 @@
+{
+  "id": 139,
+  "type": "informational",
+  "cluster": "led-lighting-planted-tanks",
+  "slug": "easy-low-light-plants-that-need-no-co2",
+  "title": "12 Hardy Low-Light Plants That Thrive Without Expensive Gear",
+  "metaTitle": "Low Light Aquarium Plants List for Budget Hobbyists",
+  "metaDescription": "Discover cost-effective low light aquarium plants that thrive with minimal care. Perfect for US freshwater hobbyists seeking budget-friendly options.",
+  "primaryKeyword": "low light aquarium plants list",
+  "searchIntentSummary": "Educational cost and care guide answering low light aquarium plants list for US freshwater hobbyists",
+  "excerpt": "Explore our comprehensive guide on low light aquarium plants that thrive without expensive equipment. Perfect for budget-conscious hobbyists!",
+  "readTime": "7 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/easy-low-light-plants-that-need-no-co2.webp",
+  "imageAlt": "A variety of low light aquarium plants in a freshwater tank",
+  "amazonProductFocus": "Aquarium Co-Op Easy Green Thrive",
+  "targetTransactionalSlug": "best-liquid-aquarium-plant-fertilizers",
+  "relatedSlugs": [
+    "best-liquid-aquarium-plant-fertilizers",
+    "best-budget-led-lights-for-10-to-20-gallon-tanks",
+    "best-led-lights-for-55-and-75-gallon-tanks",
+    "best-planted-tank-led-lights-high-par"
+  ],
+  "keyTakeaways": [
+    "Low light plants can thrive in tanks with 1-2 watts per gallon.",
+    "Monthly fertilization costs using Easy Green Thrive can be as low as $3.",
+    "Initial setup costs for low light plants can start around $50."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding Low Light Requirements",
+      "paragraphs": [
+        "Low light aquarium plants are ideal for hobbyists who prefer a low-maintenance setup. These plants thrive in environments with 1-2 watts of light per gallon, making them perfect for tanks that do not require intense lighting. This allows you to save on electricity costs while still creating a vibrant aquatic environment.",
+        "In addition to lower light requirements, these plants can adapt to a range of water conditions, making them suitable for various freshwater setups. They typically flourish in temperatures between 70°F and 80°F, which aligns well with the needs of most freshwater fish."
+      ]
+    },
+    {
+      "heading": "Cost Breakdown for Low Light Plant Setup",
+      "paragraphs": [
+        "Setting up a low light aquarium can be budget-friendly. The initial costs may include the tank, substrate, plants, and lighting. For a 20-gallon tank, you can expect to spend around $50-$100 on plants and substrate, depending on the species chosen. Affordable options include Java Fern, Anubias, and Cryptocoryne, which can often be found at local fish stores or online.",
+        "In terms of lighting, energy-efficient LED lights are a great choice. A 20-gallon tank may require a light fixture that uses about 20 watts. At an electricity rate of $0.16 per kWh, running a 20-watt light for 8 hours a day would cost approximately $0.25 per month."
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Cost (USD)",
+          "Wattage",
+          "Monthly Cost (USD)"
+        ],
+        "rows": [
+          [
+            "LED Light Fixture",
+            "30",
+            "20",
+            "0.25"
+          ],
+          [
+            "Substrate",
+            "20",
+            "-",
+            "-"
+          ],
+          [
+            "Low Light Plants (5)",
+            "50",
+            "-",
+            "-"
+          ],
+          [
+            "Fertilizer (Easy Green Thrive)",
+            "10",
+            "-",
+            "3"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Caring for Your Low Light Plants",
+      "paragraphs": [
+        "Caring for low light aquarium plants is straightforward. Regular maintenance includes trimming dead leaves, ensuring proper water parameters, and adding fertilizers as needed. Using a liquid fertilizer like Aquarium Co-Op's Easy Green Thrive can enhance plant growth without breaking the bank. A single bottle can last several months, costing around $10 and providing a nutrient boost for your plants.",
+        "It's also essential to monitor your tank's water quality. Regular water changes (about 10-20% weekly) will help maintain a healthy environment for both plants and fish. This routine can prevent algae blooms and ensure your plants remain vibrant and healthy."
+      ],
+      "bullets": [
+        "Trim dead or yellowing leaves regularly.",
+        "Perform weekly water changes of 10-20%.",
+        "Use liquid fertilizers every 1-2 weeks."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What are some examples of low light aquarium plants?",
+      "a": "Examples include Java Fern, Anubias, Cryptocoryne, and Amazon Sword."
+    },
+    {
+      "q": "How much light do low light plants need?",
+      "a": "Low light plants typically thrive in 1-2 watts of light per gallon."
+    },
+    {
+      "q": "Can I use regular LED lights for low light plants?",
+      "a": "Yes, regular LED lights can work well, but ensure they provide the appropriate wattage for your tank size."
+    }
+  ]
+}

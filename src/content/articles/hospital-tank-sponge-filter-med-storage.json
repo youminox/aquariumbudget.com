@@ -1,0 +1,115 @@
+{
+  "id": 306,
+  "type": "informational",
+  "cluster": "fish-food-medications-care",
+  "slug": "hospital-tank-sponge-filter-med-storage",
+  "title": "Setting Up an Emergency Hospital Tote for Under $25",
+  "metaTitle": "Hospital Tank Setup Cost: Budget Guide for Hobbyists",
+  "metaDescription": "Learn the essential costs for setting up a hospital tank under $25. Perfect for US freshwater hobbyists looking for budget-friendly solutions.",
+  "primaryKeyword": "hospital tank setup cost",
+  "searchIntentSummary": "Educational cost and care guide answering hospital tank setup cost for US freshwater hobbyists",
+  "excerpt": "Setting up a hospital tank doesn't have to break the bank. Discover how to do it for under $25 and keep your fish healthy!",
+  "readTime": "5 min read",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featuredImage": "/images/articles/hospital-tank-sponge-filter-med-storage.webp",
+  "imageAlt": "Budget-friendly hospital tank setup with essential supplies",
+  "amazonProductFocus": "Hikari freeze dried bloodworms brine shrimp",
+  "targetTransactionalSlug": "best-freeze-dried-and-frozen-treat-foods",
+  "relatedSlugs": [
+    "best-freeze-dried-and-frozen-treat-foods",
+    "best-tropical-fish-pellets-and-flakes",
+    "best-sinking-wafers-for-bottom-dwellers",
+    "best-betta-fish-pellets-high-protein"
+  ],
+  "keyTakeaways": [
+    "You can set up a basic hospital tank for under $25.",
+    "Essential supplies include a small tank, heater, and filter.",
+    "Consider using freeze-dried foods for easy feeding during recovery."
+  ],
+  "sections": [
+    {
+      "heading": "Understanding the Hospital Tank Setup Cost",
+      "paragraphs": [
+        "A hospital tank is essential for treating sick fish or isolating new arrivals. Setting up a basic hospital tank can be done on a budget, with costs typically ranging from $20 to $25. This setup is crucial for maintaining the health of your main aquarium by preventing the spread of disease.",
+        "The primary expenses include a small tank (5 to 10 gallons), a heater, a filter, and some basic decorations to reduce stress for the fish. By carefully selecting equipment and supplies, you can create a functional hospital tank without overspending."
+      ],
+      "bullets": [
+        "Small tank (5-10 gallons): $15",
+        "Heater: $10",
+        "Filter: $10",
+        "Basic decorations: $5"
+      ]
+    },
+    {
+      "heading": "Cost Breakdown of Essential Supplies",
+      "paragraphs": [
+        "Here’s a detailed breakdown of the costs involved in setting up a hospital tank. A 5-gallon tank typically costs around $15, while a heater suitable for small tanks can be found for about $10. A basic filter is essential for maintaining water quality and can be purchased for approximately $10 as well.",
+        "In addition to these essentials, consider adding some decorations or hiding spots, which can be obtained for as little as $5. This will help reduce stress for your fish during treatment."
+      ],
+      "table": {
+        "headers": [
+          "Item",
+          "Estimated Cost (USD)",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "5-Gallon Tank",
+            "$15",
+            "Basic glass or acrylic tank"
+          ],
+          [
+            "Heater",
+            "$10",
+            "Submersible heater for small tanks"
+          ],
+          [
+            "Filter",
+            "$10",
+            "Hang-on-back or sponge filter"
+          ],
+          [
+            "Decorations",
+            "$5",
+            "Plants or rocks for hiding spots"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Feeding Your Fish During Recovery",
+      "paragraphs": [
+        "Feeding your fish during their recovery is crucial, and using freeze-dried foods can be a convenient option. Hikari freeze-dried bloodworms or brine shrimp are excellent choices that are both nutritious and easy to store. These foods typically range from $5 to $10, depending on the size of the package.",
+        "These freeze-dried options not only provide essential nutrients but are also easy to digest, making them suitable for fish that may be stressed or recovering from illness."
+      ],
+      "bullets": [
+        "Hikari freeze-dried bloodworms: $5-$10",
+        "Hikari freeze-dried brine shrimp: $5-$10",
+        "Easy to store and feed",
+        "Nutritious options for recovering fish"
+      ]
+    },
+    {
+      "heading": "Total Hospital Tank Setup Cost",
+      "paragraphs": [
+        "When you add up the costs for the essential supplies and feeding options, the total hospital tank setup cost can remain under $25. This budget-friendly approach ensures that you can provide a safe and effective environment for your fish without overspending.",
+        "By investing in these basic supplies, you not only protect your fish but also save money in the long run by preventing the spread of disease in your main aquarium."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What size tank is best for a hospital setup?",
+      "a": "A 5 to 10-gallon tank is ideal for a hospital setup, providing enough space for your fish while being manageable in size."
+    },
+    {
+      "q": "How often should I change the water in the hospital tank?",
+      "a": "It's recommended to perform partial water changes of 25% every few days to maintain water quality during treatment."
+    },
+    {
+      "q": "Can I use a hospital tank for quarantine purposes?",
+      "a": "Yes, a hospital tank can also serve as a quarantine tank for new fish before introducing them to your main aquarium."
+    }
+  ]
+}
