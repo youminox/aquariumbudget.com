@@ -65,7 +65,7 @@ Deno.serve(async (req: Request) => {
       return { status: r.status, j };
     };
 
-    for (const model of ["gpt-image-2", "gpt-image-2-mini", "gpt-image-1-mini", "gpt-image-1.5", "gpt-image-1"]) {
+    for (const model of ["gpt-image-2.5-flare", "gpt-image-2", "gpt-image-2-mini", "gpt-image-1-mini", "gpt-image-1.5", "gpt-image-1"]) {
       const { status, j } = await callOpenAI(model);
       const b64 = j?.data?.[0]?.b64_json;
       if (b64) {
