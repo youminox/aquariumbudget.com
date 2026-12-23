@@ -5,7 +5,7 @@ import { OWNER_EMAIL, OWNER_LOCATION, OWNER_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "Privacy Policy for AquariumBudget.com, owned by CARLOS LINGAN BORJA.",
+  description: "Privacy Policy for AquariumBudget.com, owned by CARLOS EDEN LINGAN BORJA.",
   alternates: { canonical: `${SITE_URL}/privacy-policy` },
 };
 

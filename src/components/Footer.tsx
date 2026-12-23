@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CLUSTERS, OWNER_EMAIL, OWNER_LOCATION, OWNER_NAME, SITE_NAME } from "@/lib/site";
+import { CLUSTERS, OWNER_EMAIL, OWNER_LOCATION, SITE_NAME } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -14,7 +14,7 @@ export default function Footer() {
             Independent US freshwater aquarium cost calculator, electricity math, and equipment comparisons. Built for clear, realistic hobby budgeting.
           </p>
           <p className="mt-3 text-[11px] text-slate-400">
-            Operated by <strong className="text-slate-200">{OWNER_NAME}</strong> · {OWNER_LOCATION} ·{" "}
+            {OWNER_LOCATION} ·{" "}
             <a href={`mailto:${OWNER_EMAIL}`} className="underline hover:text-white">
               {OWNER_EMAIL}
             </a>
@@ -81,6 +81,11 @@ export default function Footer() {
                 Legal Notice &amp; Contact
               </Link>
             </li>
+            <li>
+              <Link href="/carlos-eden-lingan-borja" className="hover:text-white transition">
+                About the Owner
+              </Link>
+            </li>
           </ul>
         </div>
       </div>
@@ -88,7 +93,14 @@ export default function Footer() {
       <div className="border-t border-slate-800 py-5">
         <div className="wrap flex flex-wrap items-center justify-between gap-3 text-[11px] text-slate-400">
           <p>
-            © {new Date().getFullYear()} {SITE_NAME}.com — Owned by {OWNER_NAME}.
+            © {new Date().getFullYear()} {SITE_NAME}.com · This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja"
+              className="font-semibold text-white underline decoration-[#8cc63f]/70 underline-offset-2 hover:text-[#8cc63f]"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
           <p>
             As an Amazon Associate, we earn from qualifying purchases (aquariumbudget-20 / aquariumbudget-21).

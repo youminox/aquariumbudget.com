@@ -3,7 +3,7 @@ export const SITE_NAME = "AquariumBudget";
 export const SITE_TAGLINE = "US Freshwater Aquarium Setup & Running Cost Guide";
 export const ADSENSE_CLIENT = "ca-pub-1070738569472471";
 
-export const OWNER_NAME = "CARLOS LINGAN BORJA";
+export const OWNER_NAME = "CARLOS EDEN LINGAN BORJA";
 export const OWNER_LOCATION = "Lima, Peru";
 export const OWNER_EMAIL = "info@charlielingan.com";
 
@@ -126,7 +126,9 @@ export function organizationLd() {
     email: OWNER_EMAIL,
     founder: {
       "@type": "Person",
-      name: OWNER_NAME,
+      name: "Carlos Eden Lingan Borja",
+      alternateName: "Charlie Lingan",
+      url: `${SITE_URL}/carlos-eden-lingan-borja`,
     },
   };
 }

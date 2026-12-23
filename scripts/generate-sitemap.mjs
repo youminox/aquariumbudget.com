@@ -23,6 +23,7 @@ const STATIC_ROUTES = [
   { loc: "/privacy-policy", priority: "0.3", changefreq: "yearly" },
   { loc: "/terms-of-service", priority: "0.3", changefreq: "yearly" },
   { loc: "/legal-notice", priority: "0.3", changefreq: "yearly" },
+  { loc: "/carlos-eden-lingan-borja", priority: "0.5", changefreq: "yearly" },
 ];
 
 const today = new Date().toISOString().slice(0, 10);
